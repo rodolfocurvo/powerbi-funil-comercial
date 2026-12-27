@@ -73,7 +73,7 @@ Perdidas = CALCULATE([Total Oportunidades], fato_oportunidades[etapa] = "Perdido
 
 ## Archivos
 
-- [`funil-comercial-cambio.pbix`](funil-comercial-cambio.pbix) — dashboard completo (abrir en Power BI Desktop, gratuito).
+- [`funil-vetta-v2.pbix`](funil-vetta-v2.pbix) — dashboard completo (abrir en Power BI Desktop, gratuito).
 - [`dados/`](dados/) — los tres CSV del modelo.
 - [`gerar_dados.py`](gerar_dados.py) — script que genera el dataset sintético.
 - [`logo-vetta-cambio.png`](logo-vetta-cambio.png) — identidad visual de la empresa ficticia.

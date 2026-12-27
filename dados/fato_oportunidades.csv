@@ -1,0 +1,1994 @@
+id_oportunidade,data_criacao,id_vendedor,id_segmento,origem,etapa,valor_estimado,ciclo_dias
+1,2025-01-01,6,3,Prospecção ativa,Perdido,45263.39,18
+2,2025-01-07,2,5,Inbound,Prospecção,101781.04,
+3,2025-01-14,2,4,Indicação,Prospecção,59066.08,
+4,2025-01-05,2,3,Prospecção ativa,Fechado,13539.23,22
+5,2025-01-13,1,5,Prospecção ativa,Prospecção,87281.24,
+6,2025-01-07,6,1,Prospecção ativa,Fechado,19712.09,53
+7,2025-01-06,3,3,Prospecção ativa,Reunião,65335.87,
+8,2025-01-06,5,6,Prospecção ativa,Perdido,23531.94,14
+9,2025-01-08,1,3,Prospecção ativa,Reunião,54525.34,
+10,2025-01-07,6,4,Prospecção ativa,Prospecção,37345.97,
+11,2025-01-08,6,5,Indicação,Prospecção,32173.59,
+12,2025-01-12,2,2,Indicação,Negociação,36064.11,
+13,2025-01-13,5,4,Indicação,Prospecção,97952.72,
+14,2025-01-18,3,6,Prospecção ativa,Perdido,40581.22,45
+15,2025-01-27,6,5,Inbound,Reunião,50456.91,
+16,2025-01-17,1,5,Prospecção ativa,Reunião,30856.75,
+17,2025-01-19,1,1,Inbound,Prospecção,9748.03,
+18,2025-01-18,2,3,Indicação,Prospecção,115730.38,
+19,2025-01-23,3,4,Parceria,Prospecção,34027.02,
+20,2025-01-04,2,2,Prospecção ativa,Perdido,53324.25,15
+21,2025-01-02,3,1,Indicação,Negociação,45685.39,
+22,2025-01-16,4,2,Prospecção ativa,Prospecção,29192.41,
+23,2025-01-28,6,1,Inbound,Prospecção,16899.93,
+24,2025-01-11,1,2,Prospecção ativa,Fechado,9070.16,8
+25,2025-01-03,2,2,Prospecção ativa,Reunião,74596.74,
+26,2025-01-01,4,3,Parceria,Prospecção,16144.26,
+27,2025-01-24,5,6,Inbound,Perdido,49782.4,14
+28,2025-01-02,5,4,Indicação,Prospecção,20670.18,
+29,2025-01-20,1,6,Evento,Reunião,49657.2,
+30,2025-01-02,5,1,Prospecção ativa,Prospecção,62877.57,
+31,2025-01-07,6,6,Prospecção ativa,Perdido,43916.89,75
+32,2025-01-07,5,3,Prospecção ativa,Fechado,33721.16,45
+33,2025-01-20,6,5,Prospecção ativa,Prospecção,18641.69,
+34,2025-01-05,3,1,Evento,Prospecção,21650.35,
+35,2025-01-07,6,3,Prospecção ativa,Prospecção,22165.22,
+36,2025-01-28,1,1,Inbound,Prospecção,16644.03,
+37,2025-01-05,6,3,Prospecção ativa,Reunião,43837.15,
+38,2025-01-23,2,5,Prospecção ativa,Fechado,22574.3,20
+39,2025-01-12,5,4,Parceria,Prospecção,82266.38,
+40,2025-01-06,2,4,Prospecção ativa,Prospecção,69238.92,
+41,2025-01-26,6,1,Prospecção ativa,Perdido,14063.95,58
+42,2025-01-11,3,1,Parceria,Reunião,86410.42,
+43,2025-01-04,3,2,Indicação,Prospecção,15840.97,
+44,2025-01-14,5,5,Prospecção ativa,Prospecção,33813.99,
+45,2025-01-26,5,6,Inbound,Prospecção,56687.36,
+46,2025-01-03,6,3,Inbound,Prospecção,41254.32,
+47,2025-01-11,4,6,Prospecção ativa,Perdido,154500.66,45
+48,2025-01-13,5,1,Prospecção ativa,Reunião,49142.86,
+49,2025-01-15,4,6,Prospecção ativa,Reunião,63495.22,
+50,2025-01-03,3,5,Inbound,Prospecção,24472.56,
+51,2025-01-26,2,2,Prospecção ativa,Perdido,29811.93,31
+52,2025-01-23,6,4,Indicação,Reunião,59213.58,
+53,2025-01-14,2,2,Evento,Prospecção,36204.71,
+54,2025-01-28,1,4,Prospecção ativa,Fechado,72342.37,71
+55,2025-01-14,5,4,Evento,Prospecção,38407.74,
+56,2025-01-08,6,3,Inbound,Reunião,29308.36,
+57,2025-01-10,2,3,Prospecção ativa,Prospecção,33602.78,
+58,2025-01-07,1,4,Prospecção ativa,Fechado,140415.82,9
+59,2025-01-28,5,4,Indicação,Prospecção,26245.03,
+60,2025-01-27,4,5,Inbound,Fechado,36863.45,50
+61,2025-01-22,6,4,Inbound,Prospecção,64327.1,
+62,2025-01-19,5,6,Prospecção ativa,Prospecção,16801.96,
+63,2025-01-02,3,4,Prospecção ativa,Perdido,109495.49,17
+64,2025-01-16,1,6,Indicação,Prospecção,23114.32,
+65,2025-01-25,6,1,Inbound,Prospecção,24055.78,
+66,2025-01-22,1,5,Parceria,Negociação,142108.79,
+67,2025-01-06,3,1,Indicação,Prospecção,115883.42,
+68,2025-01-13,4,6,Prospecção ativa,Prospecção,70385.95,
+69,2025-01-23,3,6,Inbound,Reunião,70057.21,
+70,2025-01-14,6,3,Prospecção ativa,Prospecção,13612.99,
+71,2025-01-16,1,4,Parceria,Prospecção,170240.74,
+72,2025-01-14,2,6,Indicação,Prospecção,256622.02,
+73,2025-01-25,4,4,Prospecção ativa,Prospecção,5379.92,
+74,2025-01-27,1,3,Evento,Perdido,23871.23,40
+75,2025-01-11,3,5,Inbound,Perdido,69819.47,37
+76,2025-01-23,4,6,Inbound,Fechado,15020.25,54
+77,2025-01-16,5,5,Prospecção ativa,Prospecção,44356.76,
+78,2025-01-15,3,3,Prospecção ativa,Negociação,23933.55,
+79,2025-01-16,3,6,Indicação,Prospecção,73727.55,
+80,2025-01-12,2,3,Prospecção ativa,Perdido,53675.82,69
+81,2025-01-04,1,5,Prospecção ativa,Perdido,13355.25,13
+82,2025-01-05,2,5,Parceria,Fechado,55499.42,73
+83,2025-01-13,4,4,Prospecção ativa,Prospecção,32458.62,
+84,2025-01-02,5,6,Prospecção ativa,Prospecção,49991.74,
+85,2025-01-03,2,2,Prospecção ativa,Perdido,12345.09,65
+86,2025-01-03,6,2,Parceria,Prospecção,64531.16,
+87,2025-01-07,4,1,Indicação,Prospecção,14972.48,
+88,2025-01-19,3,4,Prospecção ativa,Prospecção,40183.03,
+89,2025-01-03,5,1,Evento,Prospecção,46027.11,
+90,2025-01-08,6,5,Indicação,Reunião,106503.68,
+91,2025-01-25,2,4,Indicação,Perdido,37600.87,48
+92,2025-01-22,1,2,Prospecção ativa,Prospecção,98394.93,
+93,2025-01-15,1,3,Prospecção ativa,Reunião,38111.57,
+94,2025-01-17,3,5,Inbound,Prospecção,61084.46,
+95,2025-01-18,2,3,Prospecção ativa,Prospecção,48249.69,
+96,2025-01-06,3,5,Prospecção ativa,Perdido,16170.33,60
+97,2025-01-27,4,4,Prospecção ativa,Prospecção,5901.36,
+98,2025-01-17,6,2,Evento,Reunião,7597.46,
+99,2025-01-17,3,1,Prospecção ativa,Perdido,15064.94,51
+100,2025-01-11,5,5,Prospecção ativa,Prospecção,23280.01,
+101,2025-01-28,4,1,Prospecção ativa,Reunião,118315.95,
+102,2025-01-05,4,1,Prospecção ativa,Prospecção,31562.38,
+103,2025-01-28,4,1,Indicação,Reunião,28695.23,
+104,2025-01-05,1,4,Inbound,Reunião,34772.37,
+105,2025-01-11,6,5,Prospecção ativa,Reunião,339170.74,
+106,2025-01-08,6,1,Prospecção ativa,Reunião,95005.65,
+107,2025-01-23,3,1,Prospecção ativa,Prospecção,26231.81,
+108,2025-01-05,2,5,Prospecção ativa,Prospecção,24366.98,
+109,2025-01-20,4,5,Inbound,Perdido,335531.83,66
+110,2025-01-10,6,5,Prospecção ativa,Perdido,35246.9,45
+111,2025-01-07,4,4,Prospecção ativa,Perdido,81050.1,8
+112,2025-01-19,6,6,Parceria,Prospecção,264897.99,
+113,2025-01-10,2,5,Evento,Negociação,52552.49,
+114,2025-01-04,6,6,Prospecção ativa,Prospecção,15594.96,
+115,2025-01-05,1,3,Prospecção ativa,Proposta,28383.66,
+116,2025-01-09,2,3,Parceria,Prospecção,94198.63,
+117,2025-01-28,3,1,Indicação,Reunião,13484.43,
+118,2025-01-22,4,5,Prospecção ativa,Prospecção,33596.93,
+119,2025-01-22,3,5,Prospecção ativa,Prospecção,24135.32,
+120,2025-01-16,1,5,Evento,Prospecção,79712.88,
+121,2025-01-03,6,4,Parceria,Perdido,39715.19,75
+122,2025-01-05,4,4,Prospecção ativa,Prospecção,69550.39,
+123,2025-01-19,6,6,Prospecção ativa,Fechado,29754.15,37
+124,2025-01-28,3,1,Parceria,Reunião,48940.03,
+125,2025-02-03,4,1,Inbound,Prospecção,45602.61,
+126,2025-02-25,3,2,Parceria,Prospecção,47506.66,
+127,2025-02-26,2,3,Inbound,Prospecção,47613.58,
+128,2025-02-04,2,5,Prospecção ativa,Reunião,65486.45,
+129,2025-02-10,1,2,Prospecção ativa,Fechado,36158.99,20
+130,2025-02-14,5,2,Parceria,Reunião,107654.24,
+131,2025-02-14,6,1,Prospecção ativa,Perdido,10127.41,15
+132,2025-02-04,3,5,Inbound,Perdido,34512.36,19
+133,2025-02-25,6,1,Evento,Prospecção,138641.44,
+134,2025-02-06,4,4,Evento,Reunião,24787.75,
+135,2025-02-10,4,3,Inbound,Perdido,99132.83,49
+136,2025-02-21,1,4,Prospecção ativa,Prospecção,48984.63,
+137,2025-02-18,5,2,Prospecção ativa,Reunião,25988.07,
+138,2025-02-03,3,5,Prospecção ativa,Perdido,66696.16,41
+139,2025-01-31,2,3,Inbound,Perdido,34587.21,10
+140,2025-02-02,6,5,Prospecção ativa,Negociação,44136.55,
+141,2025-02-01,2,2,Inbound,Fechado,50775.75,34
+142,2025-02-24,5,1,Prospecção ativa,Reunião,51704.85,
+143,2025-02-09,1,2,Prospecção ativa,Prospecção,26091.42,
+144,2025-02-08,3,3,Prospecção ativa,Perdido,50393.26,52
+145,2025-02-02,4,6,Prospecção ativa,Reunião,120356.6,
+146,2025-02-18,4,6,Inbound,Perdido,116624.18,53
+147,2025-02-02,4,1,Prospecção ativa,Prospecção,42235.89,
+148,2025-02-09,6,3,Prospecção ativa,Prospecção,9081.01,
+149,2025-02-16,5,2,Parceria,Reunião,26969.26,
+150,2025-02-06,2,5,Prospecção ativa,Prospecção,54562.87,
+151,2025-02-18,5,4,Inbound,Prospecção,26311.01,
+152,2025-02-15,4,6,Prospecção ativa,Fechado,37586.42,43
+153,2025-02-02,6,1,Inbound,Negociação,28564.93,
+154,2025-02-20,2,3,Inbound,Reunião,28659.43,
+155,2025-02-26,3,6,Prospecção ativa,Prospecção,50116.41,
+156,2025-02-09,4,4,Inbound,Prospecção,29220.11,
+157,2025-02-17,6,4,Prospecção ativa,Prospecção,344843.85,
+158,2025-02-27,2,3,Prospecção ativa,Prospecção,87323.06,
+159,2025-02-20,6,6,Prospecção ativa,Prospecção,90785.05,
+160,2025-02-12,6,3,Evento,Prospecção,202858.27,
+161,2025-02-21,5,1,Inbound,Fechado,39228.61,24
+162,2025-02-04,1,3,Evento,Reunião,16370.76,
+163,2025-02-24,5,2,Indicação,Perdido,15937.69,37
+164,2025-02-14,5,3,Inbound,Prospecção,25595.48,
+165,2025-02-25,4,2,Prospecção ativa,Prospecção,127754.53,
+166,2025-02-09,4,5,Indicação,Prospecção,21582.97,
+167,2025-02-20,4,3,Indicação,Reunião,75507.0,
+168,2025-02-24,2,3,Prospecção ativa,Reunião,103425.91,
+169,2025-02-12,5,3,Prospecção ativa,Prospecção,34009.28,
+170,2025-02-03,6,6,Prospecção ativa,Perdido,234816.93,67
+171,2025-02-14,5,1,Parceria,Perdido,25818.3,37
+172,2025-02-09,1,1,Prospecção ativa,Prospecção,47505.61,
+173,2025-02-26,4,5,Indicação,Prospecção,56560.82,
+174,2025-02-09,4,1,Inbound,Perdido,42961.34,71
+175,2025-02-17,1,4,Evento,Perdido,19279.77,20
+176,2025-02-24,5,6,Inbound,Negociação,38801.72,
+177,2025-02-04,1,6,Inbound,Fechado,247627.96,67
+178,2025-02-08,1,6,Prospecção ativa,Reunião,81185.4,
+179,2025-02-03,3,4,Evento,Prospecção,91843.18,
+180,2025-02-05,4,6,Indicação,Prospecção,45466.08,
+181,2025-02-23,4,1,Prospecção ativa,Prospecção,22423.0,
+182,2025-02-03,1,3,Inbound,Perdido,52991.71,27
+183,2025-01-31,2,5,Inbound,Perdido,17843.29,54
+184,2025-02-11,4,1,Indicação,Perdido,40054.38,22
+185,2025-02-08,3,6,Prospecção ativa,Prospecção,39620.23,
+186,2025-02-27,1,4,Prospecção ativa,Prospecção,84413.14,
+187,2025-02-17,5,3,Evento,Prospecção,94730.23,
+188,2025-02-16,2,1,Parceria,Prospecção,20548.63,
+189,2025-02-11,5,5,Prospecção ativa,Prospecção,47631.21,
+190,2025-02-02,1,3,Prospecção ativa,Prospecção,38307.89,
+191,2025-02-13,5,1,Prospecção ativa,Fechado,47104.97,23
+192,2025-02-13,5,1,Evento,Perdido,132818.12,43
+193,2025-02-27,1,3,Prospecção ativa,Prospecção,18510.3,
+194,2025-02-19,5,1,Indicação,Reunião,10897.0,
+195,2025-02-23,5,3,Evento,Prospecção,53270.35,
+196,2025-02-24,5,4,Inbound,Reunião,47276.2,
+197,2025-02-09,4,2,Evento,Prospecção,30298.48,
+198,2025-02-01,2,4,Prospecção ativa,Perdido,104735.02,58
+199,2025-02-04,3,5,Indicação,Fechado,19324.58,56
+200,2025-02-27,5,4,Prospecção ativa,Prospecção,20931.07,
+201,2025-02-18,6,3,Prospecção ativa,Reunião,28195.28,
+202,2025-02-15,1,1,Parceria,Reunião,22779.55,
+203,2025-02-01,3,4,Indicação,Prospecção,54763.38,
+204,2025-01-31,1,4,Prospecção ativa,Fechado,10743.49,53
+205,2025-02-17,3,1,Prospecção ativa,Perdido,47286.03,19
+206,2025-02-12,3,3,Indicação,Perdido,163061.65,73
+207,2025-02-14,2,5,Evento,Reunião,27319.9,
+208,2025-02-19,6,3,Indicação,Perdido,15836.06,21
+209,2025-02-13,5,3,Inbound,Prospecção,14870.94,
+210,2025-02-25,5,5,Prospecção ativa,Negociação,16909.3,
+211,2025-02-07,1,5,Parceria,Fechado,60821.61,67
+212,2025-02-27,6,6,Prospecção ativa,Perdido,30036.62,75
+213,2025-02-10,5,3,Inbound,Prospecção,131191.08,
+214,2025-02-08,5,4,Prospecção ativa,Perdido,28496.55,69
+215,2025-02-10,4,3,Indicação,Prospecção,59900.99,
+216,2025-02-18,6,5,Prospecção ativa,Prospecção,69728.89,
+217,2025-02-09,6,1,Prospecção ativa,Fechado,84212.82,41
+218,2025-02-04,1,5,Inbound,Perdido,27391.21,49
+219,2025-02-22,4,1,Inbound,Reunião,208608.99,
+220,2025-02-15,4,6,Prospecção ativa,Prospecção,20956.51,
+221,2025-02-24,1,6,Indicação,Reunião,115939.79,
+222,2025-02-15,2,6,Parceria,Prospecção,44265.17,
+223,2025-02-10,3,4,Parceria,Proposta,38140.26,
+224,2025-02-03,3,2,Inbound,Prospecção,29813.44,
+225,2025-02-21,2,2,Inbound,Prospecção,32452.15,
+226,2025-02-10,1,4,Inbound,Fechado,26833.14,41
+227,2025-02-10,3,5,Inbound,Reunião,52284.43,
+228,2025-02-03,4,3,Prospecção ativa,Prospecção,123132.63,
+229,2025-02-20,3,3,Inbound,Perdido,31564.66,67
+230,2025-02-24,5,6,Evento,Prospecção,71259.49,
+231,2025-02-25,1,5,Prospecção ativa,Prospecção,11550.57,
+232,2025-02-01,5,5,Prospecção ativa,Perdido,91077.5,69
+233,2025-02-02,5,4,Evento,Fechado,31235.26,9
+234,2025-02-12,3,1,Inbound,Prospecção,16439.37,
+235,2025-02-02,5,1,Parceria,Reunião,14483.79,
+236,2025-02-24,2,6,Parceria,Prospecção,12584.94,
+237,2025-02-12,4,1,Inbound,Prospecção,46441.4,
+238,2025-02-11,1,2,Parceria,Proposta,33878.82,
+239,2025-02-13,5,4,Evento,Perdido,25741.1,9
+240,2025-02-07,2,1,Prospecção ativa,Perdido,67357.77,36
+241,2025-02-17,2,1,Prospecção ativa,Prospecção,50603.0,
+242,2025-02-24,6,3,Prospecção ativa,Prospecção,34425.89,
+243,2025-02-17,5,6,Parceria,Prospecção,33332.64,
+244,2025-02-11,6,6,Prospecção ativa,Reunião,33907.83,
+245,2025-02-05,5,4,Prospecção ativa,Reunião,17117.06,
+246,2025-02-01,5,4,Parceria,Prospecção,21551.41,
+247,2025-03-22,1,4,Evento,Reunião,23286.11,
+248,2025-03-23,5,5,Prospecção ativa,Reunião,56556.19,
+249,2025-03-08,4,2,Evento,Reunião,17375.37,
+250,2025-03-08,4,2,Indicação,Prospecção,28875.51,
+251,2025-03-13,3,3,Prospecção ativa,Prospecção,32150.15,
+252,2025-03-25,4,3,Parceria,Fechado,21670.72,60
+253,2025-03-11,2,2,Prospecção ativa,Reunião,40030.54,
+254,2025-03-23,3,3,Inbound,Reunião,71093.64,
+255,2025-03-25,3,2,Prospecção ativa,Proposta,138107.02,
+256,2025-03-28,1,6,Prospecção ativa,Perdido,22590.86,65
+257,2025-03-13,1,5,Inbound,Prospecção,35738.49,
+258,2025-03-25,3,5,Parceria,Reunião,127416.82,
+259,2025-03-07,1,1,Indicação,Fechado,60599.23,58
+260,2025-03-16,5,2,Parceria,Reunião,146181.11,
+261,2025-03-29,6,1,Prospecção ativa,Fechado,17233.55,62
+262,2025-03-22,3,5,Parceria,Prospecção,71046.66,
+263,2025-03-10,1,1,Inbound,Perdido,25841.41,57
+264,2025-03-04,3,2,Indicação,Prospecção,161478.6,
+265,2025-03-19,3,4,Inbound,Reunião,71521.57,
+266,2025-03-13,1,1,Prospecção ativa,Prospecção,16516.19,
+267,2025-03-21,4,3,Prospecção ativa,Reunião,39388.62,
+268,2025-03-14,4,2,Inbound,Prospecção,9919.81,
+269,2025-03-27,2,6,Prospecção ativa,Perdido,32139.94,18
+270,2025-03-02,3,4,Prospecção ativa,Fechado,45205.78,10
+271,2025-03-04,3,5,Prospecção ativa,Prospecção,27793.22,
+272,2025-03-11,4,4,Inbound,Prospecção,20107.09,
+273,2025-03-23,4,2,Prospecção ativa,Fechado,32964.3,16
+274,2025-03-13,3,2,Inbound,Fechado,14042.55,55
+275,2025-03-27,3,4,Prospecção ativa,Prospecção,20147.34,
+276,2025-03-24,2,4,Prospecção ativa,Prospecção,94009.32,
+277,2025-03-24,6,4,Parceria,Prospecção,29399.34,
+278,2025-03-27,4,3,Prospecção ativa,Prospecção,52112.5,
+279,2025-03-23,5,1,Parceria,Reunião,35891.65,
+280,2025-03-24,1,4,Inbound,Fechado,34243.19,64
+281,2025-03-21,4,5,Prospecção ativa,Reunião,68906.35,
+282,2025-03-27,3,6,Evento,Reunião,54961.49,
+283,2025-03-22,5,1,Indicação,Prospecção,13858.6,
+284,2025-03-05,1,1,Prospecção ativa,Perdido,35789.87,71
+285,2025-03-06,3,1,Indicação,Reunião,63221.81,
+286,2025-03-12,4,2,Indicação,Perdido,31994.04,28
+287,2025-03-25,2,5,Prospecção ativa,Perdido,34551.23,62
+288,2025-03-14,1,6,Inbound,Perdido,219115.77,15
+289,2025-03-20,1,5,Prospecção ativa,Perdido,62573.4,57
+290,2025-03-20,1,3,Prospecção ativa,Proposta,149407.53,
+291,2025-03-23,2,3,Prospecção ativa,Perdido,35524.58,56
+292,2025-03-15,2,4,Inbound,Prospecção,46094.01,
+293,2025-03-06,2,3,Evento,Prospecção,39159.42,
+294,2025-03-14,5,5,Inbound,Perdido,14986.41,35
+295,2025-03-11,1,3,Prospecção ativa,Reunião,58184.23,
+296,2025-03-17,5,5,Prospecção ativa,Reunião,77417.36,
+297,2025-03-28,1,6,Prospecção ativa,Perdido,17740.01,18
+298,2025-03-16,1,2,Prospecção ativa,Prospecção,231264.68,
+299,2025-03-21,6,4,Prospecção ativa,Fechado,30730.28,75
+300,2025-03-07,3,6,Prospecção ativa,Prospecção,133080.44,
+301,2025-03-23,1,2,Parceria,Prospecção,68933.2,
+302,2025-03-29,2,2,Prospecção ativa,Perdido,11470.68,60
+303,2025-03-14,4,1,Inbound,Prospecção,13618.21,
+304,2025-03-10,6,3,Indicação,Proposta,71191.42,
+305,2025-03-29,1,5,Prospecção ativa,Prospecção,91783.18,
+306,2025-03-12,3,3,Indicação,Reunião,108465.31,
+307,2025-03-02,1,2,Prospecção ativa,Reunião,11731.9,
+308,2025-03-06,6,3,Prospecção ativa,Prospecção,17296.02,
+309,2025-03-10,1,3,Inbound,Prospecção,131653.62,
+310,2025-03-15,6,1,Inbound,Fechado,158900.58,61
+311,2025-03-24,2,4,Prospecção ativa,Reunião,19053.88,
+312,2025-03-11,2,4,Inbound,Prospecção,15081.68,
+313,2025-03-02,5,6,Prospecção ativa,Proposta,52461.47,
+314,2025-03-08,1,1,Prospecção ativa,Reunião,28716.71,
+315,2025-03-27,2,2,Prospecção ativa,Perdido,127980.88,45
+316,2025-03-08,5,5,Indicação,Prospecção,30386.42,
+317,2025-03-27,2,4,Prospecção ativa,Reunião,15023.65,
+318,2025-03-12,2,4,Evento,Prospecção,23244.72,
+319,2025-03-26,4,1,Prospecção ativa,Fechado,85340.26,71
+320,2025-03-26,4,4,Inbound,Perdido,24331.31,33
+321,2025-03-27,2,5,Prospecção ativa,Prospecção,105577.75,
+322,2025-03-22,1,3,Inbound,Prospecção,15655.29,
+323,2025-03-16,5,5,Prospecção ativa,Prospecção,51363.7,
+324,2025-03-02,6,2,Inbound,Reunião,45999.98,
+325,2025-03-25,3,2,Prospecção ativa,Prospecção,27667.55,
+326,2025-03-18,1,3,Inbound,Prospecção,14782.17,
+327,2025-03-13,1,4,Evento,Proposta,51701.3,
+328,2025-03-25,5,1,Prospecção ativa,Prospecção,21542.71,
+329,2025-03-14,2,2,Parceria,Prospecção,88470.91,
+330,2025-03-25,6,4,Prospecção ativa,Reunião,10599.16,
+331,2025-03-20,3,1,Indicação,Prospecção,14230.02,
+332,2025-03-11,3,3,Prospecção ativa,Perdido,23759.01,70
+333,2025-03-26,2,6,Parceria,Prospecção,34512.8,
+334,2025-03-13,6,6,Evento,Prospecção,208179.89,
+335,2025-03-05,2,5,Parceria,Reunião,29843.0,
+336,2025-03-09,5,4,Inbound,Reunião,11318.83,
+337,2025-03-15,6,2,Prospecção ativa,Perdido,62570.49,41
+338,2025-03-09,1,2,Prospecção ativa,Prospecção,36512.28,
+339,2025-03-05,5,3,Parceria,Fechado,9865.51,12
+340,2025-03-08,3,2,Prospecção ativa,Perdido,32062.44,38
+341,2025-03-05,4,1,Evento,Proposta,25728.8,
+342,2025-03-22,1,5,Indicação,Prospecção,13379.6,
+343,2025-03-27,2,1,Parceria,Prospecção,32003.41,
+344,2025-03-16,1,2,Parceria,Reunião,39812.09,
+345,2025-03-15,2,3,Prospecção ativa,Perdido,49183.23,44
+346,2025-03-17,4,5,Indicação,Negociação,42501.28,
+347,2025-03-14,6,3,Indicação,Prospecção,25285.63,
+348,2025-03-12,4,3,Prospecção ativa,Proposta,47212.67,
+349,2025-03-09,2,1,Prospecção ativa,Perdido,4378.02,29
+350,2025-03-07,2,5,Prospecção ativa,Prospecção,25723.07,
+351,2025-03-24,6,3,Parceria,Prospecção,44357.07,
+352,2025-03-27,4,5,Prospecção ativa,Fechado,41525.09,32
+353,2025-03-27,2,3,Inbound,Prospecção,77256.41,
+354,2025-03-02,2,5,Inbound,Fechado,66431.33,50
+355,2025-03-11,3,2,Parceria,Prospecção,32042.73,
+356,2025-03-17,6,3,Prospecção ativa,Prospecção,64561.86,
+357,2025-03-20,2,4,Prospecção ativa,Prospecção,212857.05,
+358,2025-03-21,2,6,Indicação,Prospecção,194661.19,
+359,2025-03-16,1,3,Prospecção ativa,Prospecção,16264.39,
+360,2025-03-25,1,1,Prospecção ativa,Prospecção,39563.94,
+361,2025-03-19,4,1,Evento,Prospecção,60804.38,
+362,2025-03-09,2,4,Prospecção ativa,Prospecção,27246.27,
+363,2025-03-05,1,3,Prospecção ativa,Reunião,72705.55,
+364,2025-03-04,3,5,Parceria,Prospecção,63748.26,
+365,2025-03-22,2,5,Evento,Fechado,99986.99,40
+366,2025-03-23,3,3,Prospecção ativa,Perdido,29353.49,44
+367,2025-03-28,6,6,Inbound,Fechado,26655.71,69
+368,2025-03-23,3,1,Inbound,Fechado,14103.88,40
+369,2025-03-09,3,5,Prospecção ativa,Prospecção,50801.0,
+370,2025-03-13,5,4,Parceria,Prospecção,61895.33,
+371,2025-03-28,5,4,Parceria,Prospecção,149339.08,
+372,2025-03-09,4,3,Prospecção ativa,Prospecção,69828.58,
+373,2025-03-18,5,6,Parceria,Reunião,11078.98,
+374,2025-03-07,2,2,Prospecção ativa,Reunião,107662.61,
+375,2025-03-10,3,6,Parceria,Fechado,23589.86,8
+376,2025-04-20,5,5,Inbound,Negociação,215072.18,
+377,2025-04-28,5,3,Evento,Reunião,47851.46,
+378,2025-04-06,3,4,Prospecção ativa,Prospecção,52011.85,
+379,2025-04-11,6,2,Prospecção ativa,Fechado,69447.66,69
+380,2025-04-28,6,6,Prospecção ativa,Prospecção,26364.07,
+381,2025-04-09,6,4,Inbound,Perdido,38509.0,54
+382,2025-04-27,1,5,Inbound,Reunião,22779.79,
+383,2025-04-17,5,1,Prospecção ativa,Prospecção,32070.43,
+384,2025-04-12,4,5,Prospecção ativa,Prospecção,54584.44,
+385,2025-04-16,5,4,Prospecção ativa,Prospecção,47663.06,
+386,2025-04-06,3,6,Evento,Negociação,25032.69,
+387,2025-04-08,6,2,Prospecção ativa,Proposta,64562.87,
+388,2025-04-01,2,3,Inbound,Prospecção,102931.18,
+389,2025-04-09,4,4,Evento,Perdido,44779.68,54
+390,2025-04-18,6,5,Inbound,Perdido,75320.3,45
+391,2025-04-07,2,5,Inbound,Prospecção,58638.26,
+392,2025-04-22,2,6,Prospecção ativa,Perdido,83322.51,31
+393,2025-04-11,6,6,Prospecção ativa,Reunião,42654.36,
+394,2025-04-27,6,5,Prospecção ativa,Negociação,11235.52,
+395,2025-04-11,6,1,Prospecção ativa,Reunião,16248.13,
+396,2025-04-12,3,5,Prospecção ativa,Prospecção,30220.15,
+397,2025-04-19,5,5,Prospecção ativa,Prospecção,40321.31,
+398,2025-04-13,5,3,Prospecção ativa,Prospecção,31105.66,
+399,2025-04-15,3,2,Inbound,Reunião,37921.71,
+400,2025-04-03,2,5,Prospecção ativa,Fechado,47163.71,8
+401,2025-04-11,5,2,Prospecção ativa,Reunião,30655.12,
+402,2025-04-17,5,3,Prospecção ativa,Prospecção,27830.28,
+403,2025-04-24,5,5,Indicação,Reunião,38155.7,
+404,2025-04-06,4,1,Prospecção ativa,Prospecção,46113.9,
+405,2025-04-12,6,6,Inbound,Reunião,101322.77,
+406,2025-04-20,1,6,Prospecção ativa,Prospecção,36984.27,
+407,2025-04-09,4,6,Prospecção ativa,Prospecção,51016.45,
+408,2025-04-22,1,6,Indicação,Prospecção,62591.36,
+409,2025-04-04,5,6,Inbound,Reunião,39837.34,
+410,2025-04-25,3,5,Parceria,Negociação,63976.55,
+411,2025-04-08,1,1,Inbound,Prospecção,147736.15,
+412,2025-04-05,1,5,Prospecção ativa,Prospecção,173568.62,
+413,2025-04-15,3,3,Indicação,Fechado,70587.1,21
+414,2025-04-04,1,1,Evento,Prospecção,20746.91,
+415,2025-04-15,5,3,Evento,Reunião,20313.88,
+416,2025-04-15,3,4,Inbound,Perdido,38112.09,63
+417,2025-04-06,5,4,Inbound,Prospecção,38463.67,
+418,2025-04-14,4,1,Prospecção ativa,Prospecção,45458.31,
+419,2025-04-24,5,2,Parceria,Prospecção,25945.22,
+420,2025-04-23,5,1,Prospecção ativa,Prospecção,37453.78,
+421,2025-04-21,4,2,Evento,Prospecção,49953.42,
+422,2025-04-28,4,4,Evento,Perdido,14760.82,58
+423,2025-04-27,2,1,Indicação,Prospecção,25193.81,
+424,2025-04-15,3,1,Parceria,Prospecção,14184.95,
+425,2025-04-02,5,5,Prospecção ativa,Perdido,40681.37,65
+426,2025-04-11,3,1,Evento,Prospecção,15842.91,
+427,2025-04-20,4,6,Inbound,Prospecção,23305.36,
+428,2025-04-27,6,3,Indicação,Perdido,200424.66,59
+429,2025-04-04,3,5,Prospecção ativa,Reunião,21997.35,
+430,2025-04-25,4,1,Parceria,Prospecção,66270.27,
+431,2025-04-15,4,6,Indicação,Reunião,45285.48,
+432,2025-04-19,4,5,Inbound,Prospecção,54104.07,
+433,2025-04-27,2,1,Prospecção ativa,Prospecção,108331.4,
+434,2025-04-13,4,5,Parceria,Prospecção,121342.43,
+435,2025-04-05,2,4,Inbound,Prospecção,44391.56,
+436,2025-04-18,3,6,Inbound,Prospecção,25331.73,
+437,2025-04-23,3,6,Prospecção ativa,Prospecção,131750.28,
+438,2025-04-23,6,3,Inbound,Prospecção,48633.86,
+439,2025-04-22,6,4,Inbound,Prospecção,57298.1,
+440,2025-04-14,1,5,Prospecção ativa,Fechado,52914.71,14
+441,2025-04-23,3,2,Inbound,Reunião,81708.64,
+442,2025-04-08,5,6,Prospecção ativa,Prospecção,98319.11,
+443,2025-04-26,6,3,Parceria,Reunião,92291.49,
+444,2025-04-08,6,6,Inbound,Perdido,57458.33,64
+445,2025-04-06,6,1,Prospecção ativa,Fechado,43639.16,39
+446,2025-04-01,3,4,Inbound,Fechado,170634.85,45
+447,2025-04-16,5,5,Prospecção ativa,Prospecção,29719.68,
+448,2025-04-06,5,1,Inbound,Fechado,173726.95,49
+449,2025-04-12,3,2,Parceria,Prospecção,37281.55,
+450,2025-04-25,6,1,Prospecção ativa,Proposta,89510.51,
+451,2025-04-26,1,4,Prospecção ativa,Prospecção,11318.88,
+452,2025-04-25,3,5,Evento,Perdido,56681.63,28
+453,2025-04-25,5,5,Prospecção ativa,Reunião,35996.41,
+454,2025-04-18,6,6,Inbound,Prospecção,17609.45,
+455,2025-04-11,1,1,Prospecção ativa,Negociação,32321.15,
+456,2025-04-13,4,3,Prospecção ativa,Prospecção,45478.39,
+457,2025-04-20,1,6,Indicação,Prospecção,30339.48,
+458,2025-04-25,4,4,Prospecção ativa,Prospecção,37356.45,
+459,2025-04-05,6,4,Inbound,Prospecção,19519.56,
+460,2025-04-10,6,6,Inbound,Prospecção,46836.37,
+461,2025-04-18,1,3,Prospecção ativa,Prospecção,58034.17,
+462,2025-04-21,5,2,Prospecção ativa,Reunião,24824.28,
+463,2025-04-26,5,1,Evento,Prospecção,43918.19,
+464,2025-04-03,3,1,Prospecção ativa,Prospecção,99084.45,
+465,2025-04-22,6,2,Prospecção ativa,Prospecção,85358.72,
+466,2025-04-15,3,5,Inbound,Prospecção,14291.67,
+467,2025-04-26,3,4,Prospecção ativa,Reunião,85834.28,
+468,2025-04-09,3,2,Inbound,Perdido,9701.78,17
+469,2025-04-27,3,2,Evento,Reunião,72961.31,
+470,2025-04-01,5,6,Prospecção ativa,Prospecção,29800.2,
+471,2025-04-02,5,3,Indicação,Prospecção,34212.23,
+472,2025-04-12,4,2,Evento,Prospecção,68225.81,
+473,2025-04-17,5,1,Prospecção ativa,Reunião,47853.28,
+474,2025-04-17,2,4,Prospecção ativa,Prospecção,77851.04,
+475,2025-04-05,6,6,Indicação,Fechado,33674.5,33
+476,2025-04-17,3,4,Indicação,Perdido,69402.9,42
+477,2025-04-27,6,3,Indicação,Prospecção,31090.26,
+478,2025-04-19,6,1,Indicação,Reunião,41462.82,
+479,2025-04-28,3,4,Inbound,Prospecção,36300.03,
+480,2025-04-17,6,3,Prospecção ativa,Perdido,6390.8,21
+481,2025-04-16,6,4,Indicação,Prospecção,55360.78,
+482,2025-04-08,1,2,Indicação,Reunião,18576.84,
+483,2025-04-06,5,4,Indicação,Prospecção,53660.54,
+484,2025-04-03,2,4,Inbound,Fechado,13340.1,30
+485,2025-04-20,6,5,Prospecção ativa,Prospecção,27711.84,
+486,2025-04-19,1,2,Prospecção ativa,Perdido,116418.02,29
+487,2025-04-16,5,5,Prospecção ativa,Prospecção,40330.12,
+488,2025-04-16,6,2,Parceria,Perdido,34470.4,12
+489,2025-04-23,5,4,Prospecção ativa,Prospecção,73283.94,
+490,2025-04-19,6,6,Indicação,Proposta,10582.87,
+491,2025-04-18,4,3,Prospecção ativa,Prospecção,96993.59,
+492,2025-04-04,5,1,Prospecção ativa,Reunião,35197.28,
+493,2025-04-14,6,5,Prospecção ativa,Prospecção,34370.78,
+494,2025-04-09,6,4,Inbound,Reunião,38722.72,
+495,2025-04-18,4,3,Parceria,Prospecção,72125.16,
+496,2025-04-05,6,1,Inbound,Reunião,23064.53,
+497,2025-04-13,3,5,Inbound,Prospecção,15623.81,
+498,2025-04-21,1,1,Evento,Fechado,26237.15,56
+499,2025-04-13,5,6,Indicação,Prospecção,404456.82,
+500,2025-04-27,2,6,Indicação,Reunião,126782.46,
+501,2025-04-07,1,5,Indicação,Prospecção,63238.08,
+502,2025-04-12,2,6,Prospecção ativa,Reunião,70001.83,
+503,2025-04-13,4,5,Prospecção ativa,Reunião,132910.81,
+504,2025-04-24,5,5,Prospecção ativa,Prospecção,19331.49,
+505,2025-04-07,4,4,Indicação,Fechado,55000.95,55
+506,2025-04-19,4,2,Inbound,Prospecção,36381.59,
+507,2025-04-19,1,4,Prospecção ativa,Reunião,24153.44,
+508,2025-04-12,5,5,Prospecção ativa,Prospecção,28081.92,
+509,2025-04-22,6,3,Prospecção ativa,Prospecção,38305.11,
+510,2025-04-19,3,2,Parceria,Prospecção,115007.89,
+511,2025-04-07,2,6,Prospecção ativa,Proposta,17361.93,
+512,2025-04-04,1,6,Parceria,Proposta,81804.93,
+513,2025-04-11,4,5,Evento,Reunião,84430.41,
+514,2025-04-08,5,2,Prospecção ativa,Prospecção,37769.55,
+515,2025-04-17,3,4,Evento,Prospecção,37699.05,
+516,2025-04-17,4,3,Inbound,Perdido,48825.56,40
+517,2025-04-08,3,4,Parceria,Fechado,66907.43,58
+518,2025-04-09,4,2,Indicação,Prospecção,145517.06,
+519,2025-04-24,3,2,Indicação,Prospecção,71852.8,
+520,2025-04-01,2,4,Indicação,Prospecção,101797.45,
+521,2025-04-24,3,4,Prospecção ativa,Prospecção,46401.11,
+522,2025-04-23,2,1,Prospecção ativa,Reunião,24755.73,
+523,2025-04-18,3,3,Prospecção ativa,Reunião,53013.77,
+524,2025-04-06,3,3,Prospecção ativa,Reunião,37268.68,
+525,2025-04-20,3,4,Inbound,Perdido,59533.7,16
+526,2025-04-03,2,3,Prospecção ativa,Perdido,23938.4,53
+527,2025-04-24,5,5,Parceria,Perdido,118066.42,10
+528,2025-04-25,4,5,Inbound,Negociação,28972.47,
+529,2025-04-10,4,6,Prospecção ativa,Fechado,28941.9,41
+530,2025-04-18,4,2,Parceria,Prospecção,14291.04,
+531,2025-05-21,5,4,Indicação,Prospecção,27580.59,
+532,2025-05-18,2,1,Prospecção ativa,Fechado,27490.13,8
+533,2025-05-23,4,4,Prospecção ativa,Prospecção,103913.27,
+534,2025-05-26,1,5,Prospecção ativa,Fechado,66165.56,55
+535,2025-05-08,3,1,Prospecção ativa,Reunião,55944.25,
+536,2025-05-24,5,3,Prospecção ativa,Prospecção,22579.4,
+537,2025-05-21,4,5,Indicação,Prospecção,39531.03,
+538,2025-05-05,1,5,Prospecção ativa,Prospecção,29132.09,
+539,2025-05-15,6,1,Prospecção ativa,Fechado,32079.71,49
+540,2025-05-03,2,1,Prospecção ativa,Perdido,34395.65,38
+541,2025-05-13,4,2,Inbound,Perdido,130180.05,46
+542,2025-05-11,2,6,Inbound,Prospecção,43159.92,
+543,2025-05-16,6,3,Prospecção ativa,Prospecção,72997.02,
+544,2025-05-04,2,6,Prospecção ativa,Reunião,48067.65,
+545,2025-05-08,1,1,Indicação,Prospecção,53470.0,
+546,2025-05-25,1,2,Prospecção ativa,Proposta,47630.89,
+547,2025-05-21,2,6,Indicação,Perdido,6531.99,31
+548,2025-05-01,6,4,Prospecção ativa,Reunião,38807.96,
+549,2025-05-10,5,6,Indicação,Prospecção,43607.51,
+550,2025-05-15,3,5,Parceria,Prospecção,28088.59,
+551,2025-05-12,4,1,Inbound,Reunião,146630.29,
+552,2025-05-12,5,2,Prospecção ativa,Reunião,66616.89,
+553,2025-05-22,4,5,Prospecção ativa,Fechado,49701.77,23
+554,2025-05-06,1,2,Prospecção ativa,Perdido,38772.8,39
+555,2025-05-02,3,2,Inbound,Reunião,19209.57,
+556,2025-05-27,1,4,Evento,Perdido,22521.28,41
+557,2025-05-17,1,6,Prospecção ativa,Reunião,74503.72,
+558,2025-05-07,2,5,Inbound,Prospecção,147844.33,
+559,2025-05-18,4,6,Prospecção ativa,Prospecção,28634.64,
+560,2025-05-22,4,1,Prospecção ativa,Fechado,30410.87,48
+561,2025-05-28,3,4,Inbound,Reunião,55232.34,
+562,2025-05-07,4,5,Parceria,Reunião,35880.93,
+563,2025-05-24,1,3,Indicação,Reunião,27878.14,
+564,2025-05-08,2,3,Prospecção ativa,Prospecção,56226.12,
+565,2025-05-18,5,5,Indicação,Prospecção,15254.88,
+566,2025-05-05,2,3,Prospecção ativa,Prospecção,6513.31,
+567,2025-05-03,5,4,Indicação,Fechado,34565.68,19
+568,2025-05-20,6,3,Prospecção ativa,Prospecção,20067.39,
+569,2025-05-25,3,3,Evento,Reunião,48041.46,
+570,2025-05-17,1,3,Indicação,Fechado,65563.71,64
+571,2025-05-25,5,5,Indicação,Fechado,11460.86,13
+572,2025-05-18,4,3,Prospecção ativa,Reunião,23162.34,
+573,2025-05-18,2,4,Prospecção ativa,Prospecção,41821.92,
+574,2025-05-09,4,3,Inbound,Prospecção,17151.84,
+575,2025-05-12,3,2,Prospecção ativa,Prospecção,16637.24,
+576,2025-05-12,5,4,Inbound,Reunião,13496.31,
+577,2025-05-05,6,1,Prospecção ativa,Reunião,53133.7,
+578,2025-05-15,4,1,Prospecção ativa,Prospecção,17724.17,
+579,2025-05-25,3,5,Indicação,Prospecção,8674.65,
+580,2025-05-01,4,5,Parceria,Fechado,56783.04,66
+581,2025-05-21,1,1,Prospecção ativa,Reunião,183102.4,
+582,2025-05-01,3,6,Prospecção ativa,Prospecção,41683.07,
+583,2025-05-11,4,5,Indicação,Perdido,20117.27,49
+584,2025-05-16,4,6,Prospecção ativa,Perdido,137826.37,14
+585,2025-05-21,3,4,Evento,Prospecção,28756.22,
+586,2025-05-13,6,2,Prospecção ativa,Reunião,59062.84,
+587,2025-05-08,4,2,Indicação,Perdido,10267.25,32
+588,2025-05-28,2,3,Inbound,Prospecção,101174.23,
+589,2025-05-25,2,6,Parceria,Prospecção,23612.46,
+590,2025-05-24,1,2,Prospecção ativa,Prospecção,139467.42,
+591,2025-05-14,4,3,Prospecção ativa,Prospecção,10747.35,
+592,2025-05-04,2,2,Prospecção ativa,Prospecção,58777.67,
+593,2025-05-20,2,5,Prospecção ativa,Prospecção,22456.82,
+594,2025-05-16,2,5,Evento,Reunião,20664.85,
+595,2025-05-16,2,2,Prospecção ativa,Reunião,25996.92,
+596,2025-05-07,2,1,Prospecção ativa,Prospecção,32728.57,
+597,2025-05-23,3,4,Evento,Reunião,88476.84,
+598,2025-05-24,3,4,Inbound,Prospecção,51751.97,
+599,2025-05-23,1,5,Prospecção ativa,Reunião,76451.81,
+600,2025-05-18,4,6,Prospecção ativa,Reunião,20480.72,
+601,2025-05-25,3,4,Prospecção ativa,Reunião,35157.26,
+602,2025-05-03,6,5,Prospecção ativa,Prospecção,18031.33,
+603,2025-05-15,1,2,Indicação,Prospecção,18396.09,
+604,2025-05-21,6,2,Inbound,Fechado,42182.24,72
+605,2025-05-20,2,4,Indicação,Negociação,24143.76,
+606,2025-05-25,6,1,Prospecção ativa,Reunião,33352.63,
+607,2025-05-04,2,2,Prospecção ativa,Prospecção,39772.34,
+608,2025-05-20,4,2,Prospecção ativa,Prospecção,36074.92,
+609,2025-05-20,5,1,Prospecção ativa,Perdido,10880.45,11
+610,2025-05-05,1,6,Indicação,Prospecção,31628.37,
+611,2025-05-04,4,2,Prospecção ativa,Reunião,73216.26,
+612,2025-05-18,2,4,Inbound,Perdido,13935.14,22
+613,2025-05-23,3,3,Indicação,Reunião,47186.63,
+614,2025-05-24,6,5,Parceria,Reunião,19930.08,
+615,2025-05-11,3,5,Indicação,Prospecção,166830.2,
+616,2025-05-16,5,6,Inbound,Perdido,33995.65,34
+617,2025-05-01,6,2,Inbound,Negociação,19049.07,
+618,2025-05-13,6,5,Inbound,Fechado,118106.05,68
+619,2025-05-05,6,4,Evento,Perdido,266426.19,45
+620,2025-05-19,6,6,Prospecção ativa,Proposta,86886.62,
+621,2025-05-05,3,1,Prospecção ativa,Perdido,7080.26,11
+622,2025-05-09,4,1,Indicação,Perdido,30136.71,11
+623,2025-05-25,2,1,Prospecção ativa,Fechado,45955.82,25
+624,2025-05-25,1,5,Inbound,Reunião,33436.86,
+625,2025-05-17,1,1,Prospecção ativa,Reunião,82261.66,
+626,2025-05-02,1,5,Inbound,Prospecção,50316.96,
+627,2025-05-07,2,3,Prospecção ativa,Fechado,55577.15,33
+628,2025-05-18,3,5,Prospecção ativa,Reunião,27742.97,
+629,2025-05-03,3,5,Evento,Perdido,34068.24,57
+630,2025-05-06,6,5,Evento,Prospecção,62406.71,
+631,2025-05-12,3,3,Evento,Prospecção,64296.42,
+632,2025-05-25,4,5,Prospecção ativa,Prospecção,110807.27,
+633,2025-05-15,3,6,Inbound,Prospecção,19513.51,
+634,2025-05-05,5,3,Parceria,Reunião,109775.31,
+635,2025-05-11,4,4,Prospecção ativa,Fechado,95945.84,23
+636,2025-05-17,1,4,Evento,Prospecção,21181.34,
+637,2025-05-26,3,5,Indicação,Prospecção,25726.06,
+638,2025-05-06,4,4,Prospecção ativa,Reunião,45773.66,
+639,2025-05-23,2,2,Inbound,Reunião,48336.21,
+640,2025-05-19,5,4,Prospecção ativa,Fechado,59993.87,55
+641,2025-05-11,4,6,Inbound,Reunião,23523.15,
+642,2025-05-18,3,4,Inbound,Perdido,130858.34,62
+643,2025-05-23,3,1,Indicação,Prospecção,43827.88,
+644,2025-05-28,3,1,Prospecção ativa,Proposta,10881.05,
+645,2025-05-28,1,2,Prospecção ativa,Prospecção,70189.79,
+646,2025-05-13,4,4,Indicação,Prospecção,38567.75,
+647,2025-05-13,3,4,Prospecção ativa,Prospecção,51676.27,
+648,2025-05-03,6,1,Prospecção ativa,Prospecção,23314.71,
+649,2025-05-26,4,4,Evento,Prospecção,174478.55,
+650,2025-05-15,5,4,Indicação,Perdido,72014.54,71
+651,2025-05-09,4,5,Indicação,Fechado,596718.46,17
+652,2025-05-05,6,6,Indicação,Prospecção,62782.54,
+653,2025-05-17,1,5,Evento,Proposta,9118.34,
+654,2025-05-26,5,3,Inbound,Prospecção,42005.96,
+655,2025-05-15,5,4,Indicação,Perdido,9868.91,45
+656,2025-05-24,5,3,Prospecção ativa,Negociação,50225.52,
+657,2025-05-03,2,5,Prospecção ativa,Prospecção,17494.63,
+658,2025-05-09,3,1,Inbound,Prospecção,55543.54,
+659,2025-05-06,3,6,Prospecção ativa,Negociação,79981.91,
+660,2025-05-27,4,4,Inbound,Perdido,63603.21,40
+661,2025-05-25,1,1,Prospecção ativa,Proposta,42936.03,
+662,2025-05-23,4,4,Prospecção ativa,Perdido,24225.65,12
+663,2025-05-04,5,6,Prospecção ativa,Prospecção,60389.53,
+664,2025-05-09,3,3,Prospecção ativa,Reunião,21647.48,
+665,2025-05-24,2,6,Inbound,Prospecção,43462.58,
+666,2025-05-06,3,5,Prospecção ativa,Perdido,20023.35,39
+667,2025-05-07,1,1,Inbound,Perdido,46425.62,22
+668,2025-05-03,5,2,Prospecção ativa,Prospecção,105554.66,
+669,2025-05-06,1,6,Prospecção ativa,Reunião,14782.37,
+670,2025-05-09,4,6,Parceria,Prospecção,30603.5,
+671,2025-05-03,3,1,Prospecção ativa,Perdido,34529.6,32
+672,2025-05-20,4,2,Inbound,Perdido,36263.43,11
+673,2025-05-03,1,5,Inbound,Prospecção,11699.58,
+674,2025-05-21,6,1,Parceria,Prospecção,14736.81,
+675,2025-05-13,5,1,Indicação,Prospecção,39290.38,
+676,2025-05-28,6,1,Indicação,Reunião,88425.4,
+677,2025-05-19,5,3,Prospecção ativa,Perdido,12317.15,50
+678,2025-05-03,4,3,Inbound,Fechado,52171.29,17
+679,2025-05-21,4,6,Prospecção ativa,Perdido,20120.3,46
+680,2025-05-16,5,4,Parceria,Perdido,13743.25,73
+681,2025-05-15,6,5,Prospecção ativa,Prospecção,10592.02,
+682,2025-05-16,5,1,Prospecção ativa,Prospecção,10585.5,
+683,2025-05-27,5,1,Evento,Perdido,79435.23,58
+684,2025-05-11,1,6,Indicação,Reunião,198690.24,
+685,2025-05-19,2,3,Prospecção ativa,Reunião,20376.55,
+686,2025-05-06,4,2,Parceria,Perdido,39463.23,29
+687,2025-05-03,6,6,Indicação,Reunião,82256.19,
+688,2025-05-05,2,2,Inbound,Perdido,40018.26,45
+689,2025-05-12,4,1,Indicação,Reunião,40868.24,
+690,2025-06-06,3,1,Prospecção ativa,Prospecção,38562.32,
+691,2025-06-21,1,1,Inbound,Negociação,81907.15,
+692,2025-06-03,1,2,Inbound,Prospecção,30349.83,
+693,2025-06-21,3,2,Inbound,Proposta,32679.73,
+694,2025-06-15,5,4,Prospecção ativa,Perdido,29727.03,31
+695,2025-06-20,3,3,Prospecção ativa,Reunião,92565.58,
+696,2025-06-05,3,2,Evento,Prospecção,112322.1,
+697,2025-06-19,2,5,Parceria,Prospecção,1634.32,
+698,2025-06-18,4,4,Prospecção ativa,Prospecção,60076.37,
+699,2025-06-10,4,5,Prospecção ativa,Prospecção,96769.09,
+700,2025-06-01,1,4,Inbound,Perdido,14403.1,17
+701,2025-06-17,1,6,Inbound,Prospecção,20515.5,
+702,2025-06-20,1,1,Indicação,Reunião,13063.2,
+703,2025-06-24,2,6,Prospecção ativa,Prospecção,29400.82,
+704,2025-06-20,1,6,Prospecção ativa,Prospecção,32136.2,
+705,2025-06-13,3,6,Parceria,Reunião,60039.92,
+706,2025-06-10,6,1,Indicação,Prospecção,33372.59,
+707,2025-06-12,3,4,Inbound,Fechado,56312.59,49
+708,2025-06-07,5,1,Inbound,Prospecção,115540.21,
+709,2025-06-24,2,3,Prospecção ativa,Reunião,29550.78,
+710,2025-06-11,4,4,Indicação,Prospecção,36974.73,
+711,2025-06-26,5,3,Indicação,Reunião,73669.89,
+712,2025-06-14,1,1,Prospecção ativa,Reunião,22339.94,
+713,2025-06-04,2,5,Parceria,Proposta,37876.98,
+714,2025-06-23,6,1,Prospecção ativa,Reunião,55072.27,
+715,2025-06-10,6,6,Inbound,Reunião,43737.41,
+716,2025-06-14,3,5,Prospecção ativa,Prospecção,22680.03,
+717,2025-06-15,3,3,Inbound,Fechado,166291.44,26
+718,2025-06-05,2,1,Prospecção ativa,Fechado,43620.75,47
+719,2025-06-11,2,3,Prospecção ativa,Prospecção,42161.92,
+720,2025-05-31,4,4,Inbound,Prospecção,152183.63,
+721,2025-06-16,3,6,Inbound,Proposta,44856.33,
+722,2025-06-18,6,4,Prospecção ativa,Perdido,22927.81,48
+723,2025-06-01,5,6,Prospecção ativa,Reunião,61530.16,
+724,2025-06-02,5,4,Inbound,Prospecção,110304.35,
+725,2025-06-15,3,5,Inbound,Prospecção,91354.59,
+726,2025-06-04,6,4,Prospecção ativa,Negociação,69513.43,
+727,2025-06-25,6,4,Inbound,Reunião,46497.06,
+728,2025-06-09,4,5,Parceria,Reunião,57612.93,
+729,2025-06-13,6,3,Prospecção ativa,Prospecção,121204.69,
+730,2025-06-04,2,2,Evento,Perdido,49846.76,66
+731,2025-06-07,1,1,Prospecção ativa,Reunião,49051.08,
+732,2025-06-21,3,4,Prospecção ativa,Prospecção,48617.64,
+733,2025-06-24,3,4,Parceria,Reunião,51026.17,
+734,2025-06-27,3,6,Inbound,Prospecção,77137.45,
+735,2025-06-23,5,1,Evento,Perdido,22123.45,60
+736,2025-06-20,3,1,Prospecção ativa,Reunião,43320.84,
+737,2025-06-05,1,5,Inbound,Reunião,152480.9,
+738,2025-06-09,3,6,Inbound,Fechado,20951.08,69
+739,2025-06-13,3,2,Prospecção ativa,Perdido,98612.35,75
+740,2025-06-22,5,6,Inbound,Negociação,38627.52,
+741,2025-06-11,2,4,Evento,Prospecção,67201.81,
+742,2025-06-22,3,1,Inbound,Perdido,29331.82,17
+743,2025-06-13,6,1,Prospecção ativa,Prospecção,40881.61,
+744,2025-06-03,3,1,Prospecção ativa,Prospecção,180760.28,
+745,2025-06-19,2,5,Parceria,Negociação,97286.53,
+746,2025-06-05,5,6,Inbound,Proposta,45732.55,
+747,2025-06-09,2,5,Prospecção ativa,Prospecção,94890.2,
+748,2025-06-22,5,2,Prospecção ativa,Prospecção,21237.68,
+749,2025-06-12,4,2,Indicação,Reunião,25657.73,
+750,2025-06-16,2,4,Inbound,Prospecção,43330.85,
+751,2025-06-10,4,1,Prospecção ativa,Reunião,182491.82,
+752,2025-06-07,5,4,Prospecção ativa,Prospecção,92681.93,
+753,2025-06-21,3,2,Prospecção ativa,Prospecção,57920.33,
+754,2025-06-16,6,6,Prospecção ativa,Perdido,24038.16,58
+755,2025-06-03,2,4,Inbound,Reunião,46396.27,
+756,2025-06-25,6,4,Prospecção ativa,Prospecção,40832.15,
+757,2025-06-14,1,1,Prospecção ativa,Reunião,25065.93,
+758,2025-06-04,3,5,Inbound,Prospecção,61804.57,
+759,2025-06-15,4,2,Prospecção ativa,Perdido,16462.36,55
+760,2025-06-14,4,1,Prospecção ativa,Prospecção,78062.11,
+761,2025-06-22,2,4,Prospecção ativa,Perdido,39056.4,67
+762,2025-06-15,5,2,Indicação,Perdido,31645.0,12
+763,2025-06-04,3,3,Evento,Prospecção,99734.49,
+764,2025-06-12,1,4,Prospecção ativa,Perdido,64061.25,15
+765,2025-06-27,3,1,Prospecção ativa,Perdido,81164.6,67
+766,2025-06-18,1,3,Prospecção ativa,Perdido,56347.88,71
+767,2025-06-25,6,3,Prospecção ativa,Reunião,14008.24,
+768,2025-06-25,1,5,Prospecção ativa,Perdido,51354.31,41
+769,2025-06-02,5,5,Indicação,Reunião,53064.93,
+770,2025-06-25,3,4,Inbound,Fechado,65374.3,9
+771,2025-06-20,6,5,Evento,Prospecção,72042.17,
+772,2025-06-20,5,5,Evento,Prospecção,19763.27,
+773,2025-06-14,2,2,Prospecção ativa,Prospecção,25460.02,
+774,2025-06-10,1,6,Prospecção ativa,Reunião,51674.12,
+775,2025-06-19,2,4,Prospecção ativa,Perdido,4628.11,61
+776,2025-06-20,1,2,Prospecção ativa,Perdido,128103.71,9
+777,2025-06-01,1,3,Inbound,Prospecção,95716.56,
+778,2025-06-11,6,6,Evento,Reunião,71485.78,
+779,2025-06-18,6,5,Parceria,Reunião,27338.45,
+780,2025-06-25,3,3,Evento,Prospecção,186633.39,
+781,2025-06-13,2,2,Prospecção ativa,Perdido,46321.62,21
+782,2025-06-10,5,4,Indicação,Perdido,38161.27,46
+783,2025-05-31,6,5,Prospecção ativa,Prospecção,23944.02,
+784,2025-06-20,6,3,Parceria,Prospecção,42566.47,
+785,2025-06-14,4,1,Parceria,Reunião,28403.14,
+786,2025-06-26,2,3,Prospecção ativa,Prospecção,171362.11,
+787,2025-06-25,6,4,Inbound,Perdido,27650.49,19
+788,2025-06-26,2,6,Prospecção ativa,Perdido,19316.53,13
+789,2025-06-20,6,2,Inbound,Prospecção,18375.45,
+790,2025-06-20,3,3,Indicação,Proposta,50043.46,
+791,2025-06-19,6,4,Inbound,Perdido,161518.89,43
+792,2025-06-06,1,4,Prospecção ativa,Perdido,48732.08,36
+793,2025-06-02,4,2,Prospecção ativa,Prospecção,46715.48,
+794,2025-06-11,2,5,Prospecção ativa,Prospecção,14147.54,
+795,2025-06-14,6,4,Prospecção ativa,Prospecção,66822.27,
+796,2025-06-15,4,2,Prospecção ativa,Perdido,24645.9,25
+797,2025-05-31,3,3,Prospecção ativa,Perdido,14712.36,48
+798,2025-06-22,4,6,Prospecção ativa,Perdido,43363.39,37
+799,2025-06-15,3,5,Parceria,Prospecção,66305.55,
+800,2025-06-01,1,3,Indicação,Reunião,51737.25,
+801,2025-06-17,1,5,Prospecção ativa,Fechado,35714.79,47
+802,2025-06-01,2,4,Evento,Prospecção,73821.1,
+803,2025-06-08,5,3,Prospecção ativa,Reunião,32056.23,
+804,2025-06-17,6,6,Inbound,Fechado,14055.79,62
+805,2025-06-03,4,1,Prospecção ativa,Prospecção,46369.52,
+806,2025-06-03,6,2,Prospecção ativa,Reunião,24488.87,
+807,2025-06-16,3,5,Evento,Prospecção,43390.08,
+808,2025-06-13,1,2,Inbound,Prospecção,83322.55,
+809,2025-06-12,3,5,Parceria,Fechado,67089.94,41
+810,2025-06-19,6,1,Prospecção ativa,Reunião,12739.07,
+811,2025-06-23,5,2,Prospecção ativa,Reunião,31542.95,
+812,2025-06-02,5,5,Prospecção ativa,Proposta,13117.6,
+813,2025-06-20,2,1,Prospecção ativa,Prospecção,148771.38,
+814,2025-06-11,6,1,Evento,Perdido,46195.03,61
+815,2025-06-25,3,5,Prospecção ativa,Prospecção,13681.77,
+816,2025-06-14,6,2,Inbound,Prospecção,129596.98,
+817,2025-06-20,5,1,Prospecção ativa,Reunião,38799.62,
+818,2025-06-04,6,3,Evento,Fechado,36073.35,39
+819,2025-06-11,3,5,Prospecção ativa,Perdido,20464.16,17
+820,2025-06-13,6,3,Prospecção ativa,Prospecção,73275.84,
+821,2025-06-25,3,3,Parceria,Prospecção,24492.31,
+822,2025-06-23,5,3,Evento,Fechado,17894.39,58
+823,2025-06-27,6,6,Inbound,Perdido,82623.39,57
+824,2025-06-25,3,1,Prospecção ativa,Negociação,13839.44,
+825,2025-06-20,2,4,Evento,Prospecção,42375.2,
+826,2025-06-24,4,2,Indicação,Negociação,30895.22,
+827,2025-06-18,2,2,Prospecção ativa,Prospecção,32561.53,
+828,2025-06-03,6,6,Prospecção ativa,Negociação,14878.97,
+829,2025-06-16,5,6,Inbound,Prospecção,88936.75,
+830,2025-06-22,1,5,Prospecção ativa,Prospecção,44072.39,
+831,2025-06-20,4,4,Prospecção ativa,Prospecção,56439.73,
+832,2025-06-13,1,2,Prospecção ativa,Fechado,89004.76,66
+833,2025-06-04,3,6,Inbound,Prospecção,148895.78,
+834,2025-06-23,3,4,Inbound,Prospecção,49935.08,
+835,2025-06-23,1,6,Indicação,Negociação,39713.65,
+836,2025-06-17,1,1,Prospecção ativa,Reunião,41075.62,
+837,2025-06-10,4,1,Inbound,Fechado,33012.02,41
+838,2025-06-04,6,5,Inbound,Proposta,108694.59,
+839,2025-06-03,5,1,Indicação,Fechado,109835.99,71
+840,2025-06-15,6,1,Prospecção ativa,Reunião,21855.45,
+841,2025-06-13,1,2,Evento,Fechado,64428.81,38
+842,2025-06-04,5,4,Inbound,Proposta,133457.71,
+843,2025-06-21,3,1,Prospecção ativa,Prospecção,71692.68,
+844,2025-06-02,1,3,Prospecção ativa,Prospecção,107082.83,
+845,2025-06-20,2,5,Prospecção ativa,Prospecção,90066.53,
+846,2025-06-16,3,4,Prospecção ativa,Prospecção,44318.25,
+847,2025-06-23,3,3,Prospecção ativa,Perdido,36786.88,63
+848,2025-06-22,3,6,Prospecção ativa,Fechado,122290.62,23
+849,2025-06-16,5,3,Prospecção ativa,Perdido,119561.39,40
+850,2025-06-07,3,6,Prospecção ativa,Reunião,72672.57,
+851,2025-06-16,3,1,Prospecção ativa,Prospecção,20176.4,
+852,2025-06-23,1,4,Prospecção ativa,Reunião,57982.91,
+853,2025-06-20,6,5,Evento,Proposta,44750.65,
+854,2025-06-12,5,6,Prospecção ativa,Perdido,37980.66,54
+855,2025-06-21,5,4,Indicação,Fechado,33658.84,69
+856,2025-06-23,4,2,Prospecção ativa,Reunião,7991.71,
+857,2025-06-27,5,1,Inbound,Negociação,18118.96,
+858,2025-07-16,2,1,Prospecção ativa,Prospecção,24528.51,
+859,2025-07-25,2,2,Inbound,Reunião,28286.34,
+860,2025-07-05,6,4,Prospecção ativa,Fechado,25665.29,50
+861,2025-07-25,4,4,Evento,Prospecção,23192.61,
+862,2025-07-20,4,4,Inbound,Reunião,9816.1,
+863,2025-07-19,4,4,Prospecção ativa,Proposta,94584.11,
+864,2025-07-27,2,6,Prospecção ativa,Prospecção,66542.79,
+865,2025-07-20,1,6,Indicação,Fechado,44868.74,67
+866,2025-07-16,1,1,Inbound,Reunião,27873.32,
+867,2025-07-26,6,5,Prospecção ativa,Prospecção,50505.08,
+868,2025-07-01,4,1,Prospecção ativa,Fechado,43270.18,30
+869,2025-07-08,1,2,Prospecção ativa,Perdido,32589.3,59
+870,2025-07-10,3,4,Parceria,Prospecção,18802.14,
+871,2025-07-19,5,2,Indicação,Prospecção,33957.47,
+872,2025-07-01,3,4,Indicação,Proposta,45406.02,
+873,2025-07-24,5,6,Inbound,Perdido,104888.51,28
+874,2025-07-25,2,5,Parceria,Prospecção,43219.9,
+875,2025-07-26,4,5,Prospecção ativa,Prospecção,37911.28,
+876,2025-07-26,6,4,Parceria,Prospecção,28694.6,
+877,2025-07-17,5,1,Prospecção ativa,Perdido,32057.33,47
+878,2025-07-21,3,6,Prospecção ativa,Prospecção,37024.11,
+879,2025-07-10,3,2,Indicação,Prospecção,29542.44,
+880,2025-07-21,2,4,Indicação,Prospecção,39208.24,
+881,2025-07-02,6,6,Prospecção ativa,Reunião,78723.09,
+882,2025-07-11,4,5,Prospecção ativa,Reunião,18902.71,
+883,2025-07-14,1,2,Inbound,Prospecção,89219.72,
+884,2025-07-06,1,5,Inbound,Prospecção,38904.41,
+885,2025-07-19,2,1,Prospecção ativa,Prospecção,14359.95,
+886,2025-07-18,5,4,Prospecção ativa,Reunião,70120.39,
+887,2025-07-05,1,5,Prospecção ativa,Fechado,45999.1,31
+888,2025-07-27,6,1,Parceria,Prospecção,42477.64,
+889,2025-07-17,4,1,Parceria,Prospecção,108537.09,
+890,2025-07-13,3,1,Inbound,Proposta,24567.37,
+891,2025-07-13,5,4,Prospecção ativa,Proposta,78280.08,
+892,2025-07-10,3,1,Inbound,Perdido,51231.22,39
+893,2025-07-07,1,4,Prospecção ativa,Negociação,101986.85,
+894,2025-07-24,1,6,Prospecção ativa,Reunião,94955.37,
+895,2025-07-27,6,1,Inbound,Reunião,36401.25,
+896,2025-07-01,5,1,Prospecção ativa,Perdido,58484.35,8
+897,2025-07-14,4,4,Inbound,Prospecção,50630.05,
+898,2025-07-21,1,4,Indicação,Prospecção,78756.31,
+899,2025-07-26,2,5,Prospecção ativa,Perdido,12670.18,72
+900,2025-07-20,3,3,Indicação,Perdido,140716.9,25
+901,2025-07-01,2,5,Evento,Prospecção,16758.71,
+902,2025-07-06,6,2,Inbound,Reunião,48625.74,
+903,2025-07-18,5,3,Inbound,Perdido,25261.05,34
+904,2025-07-07,4,6,Inbound,Prospecção,75620.53,
+905,2025-07-12,2,1,Prospecção ativa,Fechado,15536.91,53
+906,2025-07-01,1,2,Prospecção ativa,Reunião,61481.78,
+907,2025-07-17,2,2,Prospecção ativa,Perdido,227040.8,50
+908,2025-07-06,3,4,Prospecção ativa,Prospecção,21205.65,
+909,2025-07-11,3,5,Prospecção ativa,Prospecção,86844.44,
+910,2025-07-09,2,3,Prospecção ativa,Prospecção,29029.51,
+911,2025-07-16,5,4,Prospecção ativa,Perdido,41963.89,72
+912,2025-07-11,4,5,Indicação,Perdido,39768.95,58
+913,2025-07-20,5,6,Prospecção ativa,Perdido,166653.51,54
+914,2025-07-08,5,1,Prospecção ativa,Perdido,52657.14,66
+915,2025-07-13,4,3,Evento,Fechado,53734.23,17
+916,2025-07-09,5,5,Indicação,Fechado,27007.92,49
+917,2025-07-06,6,3,Prospecção ativa,Prospecção,14687.88,
+918,2025-07-04,6,6,Indicação,Reunião,26118.48,
+919,2025-07-12,4,5,Inbound,Reunião,73774.47,
+920,2025-07-23,6,2,Indicação,Reunião,132524.33,
+921,2025-07-14,3,1,Prospecção ativa,Reunião,55393.13,
+922,2025-07-14,5,1,Prospecção ativa,Prospecção,76997.48,
+923,2025-07-13,4,6,Inbound,Prospecção,56954.29,
+924,2025-07-18,1,5,Inbound,Prospecção,22247.08,
+925,2025-07-19,5,5,Evento,Prospecção,21492.1,
+926,2025-07-17,4,2,Indicação,Reunião,51906.75,
+927,2025-07-05,1,6,Indicação,Reunião,39418.34,
+928,2025-07-02,4,3,Prospecção ativa,Fechado,15764.77,59
+929,2025-07-12,2,1,Prospecção ativa,Reunião,9123.29,
+930,2025-07-06,2,2,Prospecção ativa,Prospecção,51639.94,
+931,2025-07-18,3,5,Prospecção ativa,Prospecção,37565.77,
+932,2025-07-04,4,1,Evento,Prospecção,24702.09,
+933,2025-07-18,4,4,Indicação,Proposta,11466.95,
+934,2025-07-25,3,4,Inbound,Prospecção,23001.44,
+935,2025-07-19,6,4,Indicação,Prospecção,15612.74,
+936,2025-07-12,6,1,Prospecção ativa,Prospecção,18349.9,
+937,2025-07-09,6,1,Inbound,Prospecção,19570.32,
+938,2025-07-24,5,1,Parceria,Perdido,36883.43,71
+939,2025-07-01,4,1,Prospecção ativa,Prospecção,67455.88,
+940,2025-07-23,4,2,Prospecção ativa,Perdido,74681.47,15
+941,2025-07-02,5,6,Prospecção ativa,Prospecção,68176.69,
+942,2025-06-30,5,1,Prospecção ativa,Reunião,10958.25,
+943,2025-06-30,6,3,Prospecção ativa,Perdido,188764.2,73
+944,2025-07-20,6,6,Inbound,Reunião,33544.61,
+945,2025-07-01,4,2,Parceria,Fechado,103746.44,31
+946,2025-07-21,6,1,Prospecção ativa,Prospecção,24028.24,
+947,2025-07-13,5,1,Evento,Reunião,461656.71,
+948,2025-07-12,4,1,Prospecção ativa,Perdido,24987.7,42
+949,2025-07-20,5,3,Prospecção ativa,Prospecção,24536.52,
+950,2025-07-15,1,6,Indicação,Prospecção,69164.23,
+951,2025-07-03,5,3,Parceria,Prospecção,58288.19,
+952,2025-07-20,6,3,Parceria,Prospecção,105045.85,
+953,2025-07-16,6,6,Prospecção ativa,Prospecção,171148.65,
+954,2025-07-09,2,6,Prospecção ativa,Fechado,21716.26,11
+955,2025-07-07,6,5,Parceria,Reunião,20140.4,
+956,2025-07-25,1,5,Inbound,Reunião,60969.26,
+957,2025-07-23,3,3,Prospecção ativa,Reunião,53233.68,
+958,2025-07-21,6,6,Prospecção ativa,Prospecção,41516.14,
+959,2025-07-20,1,1,Evento,Perdido,26396.52,33
+960,2025-07-07,5,1,Prospecção ativa,Fechado,48797.15,64
+961,2025-07-20,2,3,Evento,Reunião,30021.48,
+962,2025-07-15,4,4,Indicação,Prospecção,256971.62,
+963,2025-07-25,4,1,Inbound,Perdido,44668.98,29
+964,2025-07-08,4,4,Prospecção ativa,Fechado,56597.81,31
+965,2025-06-30,1,5,Inbound,Fechado,66562.98,46
+966,2025-07-20,5,1,Prospecção ativa,Reunião,28534.25,
+967,2025-07-06,4,3,Inbound,Prospecção,20541.46,
+968,2025-07-20,6,3,Inbound,Prospecção,119573.12,
+969,2025-07-21,1,6,Inbound,Perdido,18569.26,27
+970,2025-06-30,1,1,Inbound,Prospecção,29197.6,
+971,2025-07-02,5,2,Evento,Perdido,58505.38,46
+972,2025-07-23,4,6,Evento,Proposta,27557.74,
+973,2025-07-23,4,6,Prospecção ativa,Prospecção,44044.88,
+974,2025-07-23,4,2,Prospecção ativa,Fechado,12601.72,34
+975,2025-07-05,2,1,Inbound,Prospecção,94365.64,
+976,2025-07-19,1,6,Prospecção ativa,Fechado,49566.13,19
+977,2025-06-30,1,3,Inbound,Perdido,41313.59,73
+978,2025-07-24,3,4,Indicação,Negociação,56484.08,
+979,2025-07-01,3,3,Evento,Reunião,18626.8,
+980,2025-07-04,1,5,Prospecção ativa,Reunião,61729.21,
+981,2025-07-14,5,6,Inbound,Negociação,33240.02,
+982,2025-07-25,6,3,Inbound,Proposta,118689.97,
+983,2025-07-21,6,1,Inbound,Perdido,101392.17,23
+984,2025-07-15,1,3,Evento,Prospecção,130053.2,
+985,2025-07-14,1,4,Inbound,Perdido,15759.68,10
+986,2025-07-05,3,4,Inbound,Perdido,14663.76,69
+987,2025-07-02,6,3,Evento,Prospecção,94670.94,
+988,2025-07-20,3,4,Parceria,Prospecção,92651.63,
+989,2025-07-25,5,4,Evento,Fechado,57301.35,54
+990,2025-07-04,3,4,Indicação,Negociação,27848.78,
+991,2025-07-21,2,5,Inbound,Prospecção,77865.87,
+992,2025-07-26,3,2,Indicação,Negociação,76960.19,
+993,2025-07-09,5,6,Prospecção ativa,Prospecção,66790.76,
+994,2025-07-26,2,4,Prospecção ativa,Prospecção,8286.06,
+995,2025-07-27,6,2,Inbound,Reunião,17928.8,
+996,2025-07-12,3,6,Parceria,Fechado,38083.1,57
+997,2025-07-12,1,5,Inbound,Reunião,71145.4,
+998,2025-07-03,2,3,Inbound,Prospecção,65980.07,
+999,2025-07-05,5,2,Prospecção ativa,Reunião,5950.7,
+1000,2025-07-06,6,6,Prospecção ativa,Prospecção,54323.32,
+1001,2025-07-27,2,4,Parceria,Reunião,64534.86,
+1002,2025-07-04,6,6,Prospecção ativa,Negociação,54980.84,
+1003,2025-07-22,6,6,Prospecção ativa,Reunião,26566.68,
+1004,2025-07-14,3,1,Prospecção ativa,Perdido,45645.94,19
+1005,2025-07-25,5,2,Prospecção ativa,Prospecção,58207.8,
+1006,2025-07-04,1,3,Prospecção ativa,Prospecção,63959.82,
+1007,2025-07-26,6,1,Prospecção ativa,Prospecção,87218.25,
+1008,2025-07-02,5,5,Indicação,Prospecção,88596.89,
+1009,2025-07-06,6,1,Prospecção ativa,Prospecção,15917.42,
+1010,2025-07-25,3,1,Prospecção ativa,Prospecção,49776.7,
+1011,2025-07-08,1,1,Parceria,Fechado,45034.2,75
+1012,2025-07-14,2,5,Indicação,Reunião,41926.08,
+1013,2025-07-21,1,2,Prospecção ativa,Reunião,26285.7,
+1014,2025-07-17,2,5,Prospecção ativa,Reunião,19243.6,
+1015,2025-07-12,6,2,Prospecção ativa,Perdido,21377.89,72
+1016,2025-07-19,2,4,Evento,Reunião,25716.32,
+1017,2025-07-17,1,6,Indicação,Reunião,30797.01,
+1018,2025-07-08,2,2,Prospecção ativa,Reunião,60781.24,
+1019,2025-07-16,6,3,Indicação,Prospecção,18047.15,
+1020,2025-07-18,3,5,Prospecção ativa,Perdido,136262.53,75
+1021,2025-07-17,5,4,Indicação,Fechado,18511.06,41
+1022,2025-07-01,6,6,Parceria,Prospecção,17589.19,
+1023,2025-07-22,4,2,Prospecção ativa,Perdido,15401.36,18
+1024,2025-07-09,4,3,Evento,Prospecção,19600.81,
+1025,2025-08-17,1,1,Inbound,Prospecção,37301.48,
+1026,2025-08-12,6,5,Parceria,Perdido,42093.12,8
+1027,2025-08-18,2,6,Prospecção ativa,Perdido,13794.5,28
+1028,2025-08-20,5,2,Prospecção ativa,Fechado,39856.16,21
+1029,2025-08-09,6,2,Evento,Prospecção,76762.18,
+1030,2025-08-14,3,3,Prospecção ativa,Prospecção,44944.78,
+1031,2025-08-08,6,5,Evento,Perdido,24766.34,49
+1032,2025-08-08,3,1,Prospecção ativa,Prospecção,21469.77,
+1033,2025-08-02,4,4,Prospecção ativa,Reunião,10699.62,
+1034,2025-07-30,2,6,Prospecção ativa,Perdido,57449.02,24
+1035,2025-08-10,6,4,Prospecção ativa,Prospecção,54322.21,
+1036,2025-08-08,1,2,Prospecção ativa,Prospecção,74194.51,
+1037,2025-08-05,4,6,Parceria,Perdido,174682.96,58
+1038,2025-08-15,6,6,Evento,Fechado,16541.17,37
+1039,2025-07-31,6,3,Prospecção ativa,Prospecção,29571.46,
+1040,2025-08-12,2,5,Prospecção ativa,Proposta,67145.5,
+1041,2025-08-21,1,6,Inbound,Prospecção,48768.31,
+1042,2025-08-02,2,4,Prospecção ativa,Prospecção,105066.68,
+1043,2025-08-18,2,1,Evento,Proposta,21509.82,
+1044,2025-07-31,5,4,Inbound,Fechado,34372.85,13
+1045,2025-08-04,1,1,Prospecção ativa,Prospecção,19891.77,
+1046,2025-08-18,1,4,Prospecção ativa,Prospecção,31184.7,
+1047,2025-08-02,6,1,Inbound,Prospecção,19074.66,
+1048,2025-08-24,3,6,Inbound,Perdido,10694.55,23
+1049,2025-08-19,6,5,Prospecção ativa,Prospecção,186149.96,
+1050,2025-08-05,2,6,Prospecção ativa,Reunião,49971.65,
+1051,2025-08-14,2,5,Inbound,Fechado,100840.95,22
+1052,2025-08-12,1,4,Prospecção ativa,Prospecção,40339.64,
+1053,2025-08-18,3,6,Parceria,Reunião,39589.18,
+1054,2025-08-15,1,2,Prospecção ativa,Perdido,45232.72,72
+1055,2025-08-13,5,6,Inbound,Reunião,28051.97,
+1056,2025-08-02,2,2,Prospecção ativa,Negociação,9791.86,
+1057,2025-08-19,2,2,Indicação,Perdido,50418.9,59
+1058,2025-08-18,3,3,Parceria,Prospecção,15102.72,
+1059,2025-08-22,3,2,Prospecção ativa,Reunião,59052.84,
+1060,2025-08-21,4,6,Prospecção ativa,Prospecção,47529.96,
+1061,2025-08-13,2,3,Prospecção ativa,Prospecção,199256.01,
+1062,2025-08-03,4,2,Inbound,Fechado,30231.77,29
+1063,2025-08-05,5,4,Parceria,Negociação,54005.14,
+1064,2025-08-03,1,4,Prospecção ativa,Prospecção,45528.7,
+1065,2025-08-24,1,5,Prospecção ativa,Negociação,74423.29,
+1066,2025-07-30,1,5,Inbound,Reunião,19203.46,
+1067,2025-08-17,4,2,Prospecção ativa,Fechado,42503.01,12
+1068,2025-08-02,5,3,Prospecção ativa,Prospecção,25369.83,
+1069,2025-08-11,2,3,Inbound,Reunião,11149.3,
+1070,2025-08-25,1,4,Prospecção ativa,Perdido,47517.04,17
+1071,2025-07-31,5,2,Prospecção ativa,Perdido,54619.59,43
+1072,2025-08-10,1,3,Parceria,Prospecção,53871.49,
+1073,2025-07-30,2,6,Prospecção ativa,Proposta,63354.58,
+1074,2025-08-12,6,3,Prospecção ativa,Perdido,39562.2,59
+1075,2025-08-18,6,3,Prospecção ativa,Prospecção,96707.62,
+1076,2025-08-16,4,5,Indicação,Reunião,28162.57,
+1077,2025-08-12,5,5,Inbound,Prospecção,27020.82,
+1078,2025-08-10,1,2,Parceria,Proposta,16799.05,
+1079,2025-08-26,2,3,Indicação,Prospecção,105357.03,
+1080,2025-08-12,2,2,Evento,Perdido,34134.68,61
+1081,2025-08-10,1,6,Prospecção ativa,Prospecção,37293.53,
+1082,2025-08-04,1,2,Prospecção ativa,Perdido,8156.98,74
+1083,2025-08-21,3,4,Prospecção ativa,Reunião,57080.59,
+1084,2025-08-03,1,6,Prospecção ativa,Prospecção,40307.25,
+1085,2025-08-25,4,6,Parceria,Reunião,19390.85,
+1086,2025-08-08,6,2,Prospecção ativa,Reunião,140542.56,
+1087,2025-08-03,6,2,Prospecção ativa,Proposta,46467.93,
+1088,2025-08-21,4,4,Prospecção ativa,Prospecção,66446.8,
+1089,2025-08-24,3,6,Prospecção ativa,Perdido,26895.57,20
+1090,2025-08-01,2,5,Prospecção ativa,Prospecção,24263.06,
+1091,2025-07-31,2,3,Prospecção ativa,Prospecção,39265.98,
+1092,2025-08-01,3,1,Parceria,Prospecção,130741.8,
+1093,2025-08-09,4,6,Prospecção ativa,Reunião,4928.69,
+1094,2025-08-15,1,5,Evento,Negociação,29194.27,
+1095,2025-08-13,1,6,Prospecção ativa,Prospecção,94687.99,
+1096,2025-08-04,5,5,Parceria,Prospecção,45683.97,
+1097,2025-08-13,2,3,Prospecção ativa,Prospecção,95150.96,
+1098,2025-08-06,2,5,Inbound,Prospecção,65925.05,
+1099,2025-08-26,1,4,Prospecção ativa,Reunião,21915.51,
+1100,2025-08-10,3,1,Prospecção ativa,Prospecção,15014.54,
+1101,2025-08-02,5,4,Prospecção ativa,Prospecção,16460.06,
+1102,2025-08-20,2,4,Prospecção ativa,Prospecção,101583.68,
+1103,2025-08-20,4,5,Indicação,Prospecção,139418.23,
+1104,2025-08-16,1,2,Evento,Fechado,30716.12,18
+1105,2025-08-10,4,4,Inbound,Prospecção,38197.79,
+1106,2025-08-22,1,4,Inbound,Perdido,65967.62,42
+1107,2025-08-13,1,5,Prospecção ativa,Reunião,31607.91,
+1108,2025-08-18,4,1,Parceria,Fechado,55473.39,29
+1109,2025-08-01,2,1,Prospecção ativa,Reunião,36036.44,
+1110,2025-08-05,6,3,Prospecção ativa,Reunião,3261.76,
+1111,2025-08-08,2,2,Prospecção ativa,Perdido,59407.18,56
+1112,2025-08-25,1,5,Inbound,Prospecção,50094.82,
+1113,2025-08-25,6,6,Evento,Prospecção,122407.09,
+1114,2025-08-09,1,6,Prospecção ativa,Perdido,4747.61,19
+1115,2025-07-31,2,6,Parceria,Fechado,40957.41,70
+1116,2025-08-19,4,4,Prospecção ativa,Perdido,19347.0,29
+1117,2025-08-16,5,2,Indicação,Reunião,61776.62,
+1118,2025-08-08,6,5,Parceria,Prospecção,56951.12,
+1119,2025-08-19,4,5,Indicação,Fechado,36522.44,32
+1120,2025-08-26,4,1,Prospecção ativa,Prospecção,24241.61,
+1121,2025-08-19,6,6,Prospecção ativa,Prospecção,83895.08,
+1122,2025-08-07,6,3,Prospecção ativa,Prospecção,44103.48,
+1123,2025-08-09,3,2,Parceria,Prospecção,13198.58,
+1124,2025-08-25,1,5,Prospecção ativa,Prospecção,23894.36,
+1125,2025-08-11,3,5,Prospecção ativa,Reunião,47231.2,
+1126,2025-08-23,6,3,Evento,Fechado,12470.23,17
+1127,2025-08-17,4,1,Inbound,Perdido,22870.06,38
+1128,2025-08-22,4,3,Inbound,Reunião,63160.43,
+1129,2025-08-17,1,1,Indicação,Prospecção,19839.55,
+1130,2025-08-04,1,1,Indicação,Reunião,30453.18,
+1131,2025-07-30,4,1,Indicação,Prospecção,21108.62,
+1132,2025-08-09,6,4,Evento,Perdido,55461.07,27
+1133,2025-08-15,6,3,Parceria,Fechado,21312.4,48
+1134,2025-08-03,2,1,Inbound,Prospecção,22543.41,
+1135,2025-08-01,3,6,Indicação,Reunião,39692.44,
+1136,2025-08-11,2,3,Prospecção ativa,Prospecção,80272.09,
+1137,2025-08-11,1,5,Inbound,Prospecção,23349.22,
+1138,2025-08-22,4,4,Evento,Reunião,117929.15,
+1139,2025-08-18,4,4,Prospecção ativa,Reunião,84646.96,
+1140,2025-07-31,5,3,Indicação,Reunião,32992.49,
+1141,2025-08-04,3,4,Inbound,Perdido,60460.78,47
+1142,2025-08-21,1,6,Prospecção ativa,Reunião,129361.88,
+1143,2025-08-11,3,5,Prospecção ativa,Proposta,133724.71,
+1144,2025-08-17,6,4,Inbound,Reunião,39807.57,
+1145,2025-08-07,4,1,Prospecção ativa,Perdido,145014.12,7
+1146,2025-08-13,3,2,Evento,Reunião,49029.54,
+1147,2025-08-02,4,6,Prospecção ativa,Perdido,17489.16,65
+1148,2025-08-14,6,1,Evento,Prospecção,20771.09,
+1149,2025-08-25,1,2,Prospecção ativa,Reunião,36325.44,
+1150,2025-08-05,6,3,Evento,Perdido,17397.43,40
+1151,2025-08-09,6,5,Inbound,Reunião,149092.03,
+1152,2025-08-02,2,3,Evento,Prospecção,32805.26,
+1153,2025-08-02,5,5,Prospecção ativa,Perdido,61106.06,38
+1154,2025-08-20,6,6,Evento,Prospecção,13607.71,
+1155,2025-08-05,1,6,Prospecção ativa,Prospecção,25631.71,
+1156,2025-08-05,5,5,Indicação,Reunião,87402.61,
+1157,2025-08-26,5,1,Parceria,Proposta,43423.26,
+1158,2025-08-05,1,3,Prospecção ativa,Prospecção,158594.41,
+1159,2025-08-02,2,4,Evento,Prospecção,58719.96,
+1160,2025-08-07,1,5,Prospecção ativa,Fechado,18208.13,19
+1161,2025-07-31,6,4,Inbound,Perdido,39557.06,13
+1162,2025-08-19,2,1,Prospecção ativa,Fechado,20668.86,58
+1163,2025-08-11,4,1,Prospecção ativa,Prospecção,65417.21,
+1164,2025-08-04,2,3,Inbound,Prospecção,73292.49,
+1165,2025-08-26,6,2,Prospecção ativa,Prospecção,21115.68,
+1166,2025-08-13,2,1,Inbound,Proposta,6855.66,
+1167,2025-07-30,5,3,Parceria,Prospecção,39340.4,
+1168,2025-08-02,1,1,Indicação,Prospecção,99599.41,
+1169,2025-08-04,2,1,Prospecção ativa,Prospecção,26500.06,
+1170,2025-08-10,5,3,Inbound,Perdido,25753.86,68
+1171,2025-08-02,3,6,Indicação,Prospecção,18615.34,
+1172,2025-08-06,6,2,Prospecção ativa,Perdido,26504.78,55
+1173,2025-08-19,1,3,Evento,Prospecção,101995.29,
+1174,2025-08-15,2,3,Parceria,Proposta,28122.58,
+1175,2025-08-17,5,6,Prospecção ativa,Prospecção,34300.06,
+1176,2025-08-24,3,3,Prospecção ativa,Reunião,9672.98,
+1177,2025-08-15,3,5,Indicação,Fechado,37203.09,22
+1178,2025-07-31,4,3,Prospecção ativa,Reunião,42694.85,
+1179,2025-08-16,2,1,Inbound,Reunião,13772.55,
+1180,2025-08-08,2,1,Indicação,Reunião,54467.7,
+1181,2025-08-02,3,3,Indicação,Proposta,23131.72,
+1182,2025-08-05,3,3,Prospecção ativa,Prospecção,57729.45,
+1183,2025-08-11,4,1,Prospecção ativa,Perdido,37380.83,60
+1184,2025-08-12,4,1,Parceria,Reunião,47327.94,
+1185,2025-08-18,5,5,Evento,Reunião,9331.97,
+1186,2025-08-13,5,4,Evento,Perdido,79355.32,68
+1187,2025-08-21,3,1,Prospecção ativa,Prospecção,42158.35,
+1188,2025-08-21,2,5,Prospecção ativa,Prospecção,39823.78,
+1189,2025-08-20,6,2,Prospecção ativa,Reunião,52728.11,
+1190,2025-07-30,2,5,Evento,Fechado,40629.82,22
+1191,2025-08-08,4,4,Parceria,Prospecção,105871.44,
+1192,2025-08-25,5,6,Prospecção ativa,Prospecção,22745.89,
+1193,2025-07-30,2,2,Evento,Prospecção,7787.6,
+1194,2025-08-16,2,4,Indicação,Perdido,25059.96,20
+1195,2025-09-24,4,2,Prospecção ativa,Fechado,230615.47,63
+1196,2025-08-30,3,2,Indicação,Prospecção,11275.46,
+1197,2025-09-14,2,3,Parceria,Fechado,63529.85,65
+1198,2025-09-20,2,3,Inbound,Prospecção,93497.46,
+1199,2025-09-13,5,6,Prospecção ativa,Prospecção,41205.63,
+1200,2025-09-06,2,6,Prospecção ativa,Prospecção,24078.13,
+1201,2025-09-10,1,1,Prospecção ativa,Prospecção,14310.44,
+1202,2025-09-13,6,4,Prospecção ativa,Reunião,64642.76,
+1203,2025-09-11,1,1,Inbound,Reunião,94877.74,
+1204,2025-09-03,3,1,Inbound,Reunião,45189.54,
+1205,2025-09-06,4,4,Inbound,Reunião,33525.36,
+1206,2025-09-23,2,1,Indicação,Prospecção,52704.69,
+1207,2025-09-23,2,1,Prospecção ativa,Fechado,57712.38,33
+1208,2025-09-16,4,5,Prospecção ativa,Prospecção,43809.26,
+1209,2025-08-31,4,4,Inbound,Prospecção,44442.02,
+1210,2025-09-14,3,1,Prospecção ativa,Fechado,13656.34,15
+1211,2025-09-25,2,3,Prospecção ativa,Prospecção,40138.88,
+1212,2025-08-30,5,6,Evento,Prospecção,49204.02,
+1213,2025-09-11,3,2,Prospecção ativa,Prospecção,14404.3,
+1214,2025-09-21,3,6,Parceria,Perdido,94636.19,11
+1215,2025-09-09,1,4,Indicação,Prospecção,12052.38,
+1216,2025-09-02,3,6,Prospecção ativa,Perdido,7447.72,36
+1217,2025-08-29,1,1,Inbound,Prospecção,54986.42,
+1218,2025-09-19,6,6,Prospecção ativa,Fechado,71330.98,21
+1219,2025-09-12,1,5,Parceria,Fechado,17359.65,36
+1220,2025-09-11,6,5,Indicação,Prospecção,22333.95,
+1221,2025-08-30,3,3,Inbound,Prospecção,27338.46,
+1222,2025-09-19,1,1,Prospecção ativa,Perdido,79616.79,45
+1223,2025-09-09,5,3,Evento,Reunião,24143.5,
+1224,2025-09-01,1,3,Parceria,Prospecção,49897.22,
+1225,2025-09-04,2,5,Prospecção ativa,Prospecção,22182.45,
+1226,2025-09-24,2,1,Parceria,Prospecção,57131.12,
+1227,2025-09-01,1,4,Evento,Perdido,84164.32,9
+1228,2025-09-25,4,4,Prospecção ativa,Perdido,49664.76,51
+1229,2025-08-29,5,3,Parceria,Prospecção,106497.44,
+1230,2025-09-22,1,3,Inbound,Prospecção,97284.41,
+1231,2025-09-21,6,3,Evento,Prospecção,35958.73,
+1232,2025-09-16,5,3,Prospecção ativa,Reunião,19855.91,
+1233,2025-09-08,5,4,Prospecção ativa,Negociação,16231.84,
+1234,2025-09-19,3,3,Evento,Fechado,24299.76,34
+1235,2025-09-11,1,5,Parceria,Fechado,6902.1,42
+1236,2025-09-06,4,2,Prospecção ativa,Reunião,52132.42,
+1237,2025-09-18,1,2,Inbound,Prospecção,44680.51,
+1238,2025-09-20,2,1,Parceria,Prospecção,42381.63,
+1239,2025-09-05,3,1,Prospecção ativa,Fechado,15780.13,60
+1240,2025-08-31,6,4,Evento,Perdido,28577.7,67
+1241,2025-09-07,5,1,Prospecção ativa,Reunião,83351.79,
+1242,2025-09-14,6,6,Indicação,Prospecção,31083.71,
+1243,2025-09-24,5,1,Inbound,Reunião,75377.6,
+1244,2025-09-15,6,1,Evento,Perdido,6561.98,44
+1245,2025-09-05,3,2,Inbound,Prospecção,24213.45,
+1246,2025-09-01,6,2,Prospecção ativa,Prospecção,35385.99,
+1247,2025-09-15,5,1,Parceria,Prospecção,51312.15,
+1248,2025-09-11,2,5,Evento,Prospecção,82904.01,
+1249,2025-09-11,6,5,Inbound,Prospecção,71548.96,
+1250,2025-09-01,1,4,Prospecção ativa,Prospecção,52376.69,
+1251,2025-09-22,2,2,Evento,Negociação,57392.95,
+1252,2025-08-30,4,1,Inbound,Prospecção,29333.75,
+1253,2025-09-15,2,6,Prospecção ativa,Reunião,23453.47,
+1254,2025-09-01,6,1,Prospecção ativa,Prospecção,76817.03,
+1255,2025-09-11,3,4,Inbound,Prospecção,80924.68,
+1256,2025-09-24,5,1,Prospecção ativa,Perdido,30314.24,42
+1257,2025-09-22,1,2,Prospecção ativa,Perdido,86869.75,48
+1258,2025-09-10,3,2,Parceria,Reunião,35460.34,
+1259,2025-09-17,3,1,Prospecção ativa,Fechado,18288.95,20
+1260,2025-09-05,6,3,Prospecção ativa,Reunião,51789.82,
+1261,2025-08-29,4,1,Prospecção ativa,Reunião,33849.05,
+1262,2025-09-02,4,3,Parceria,Prospecção,107729.89,
+1263,2025-08-31,2,3,Inbound,Perdido,25559.04,42
+1264,2025-09-12,6,6,Indicação,Prospecção,59180.43,
+1265,2025-08-30,4,1,Parceria,Prospecção,9130.68,
+1266,2025-09-19,6,1,Parceria,Prospecção,18209.25,
+1267,2025-09-25,2,6,Prospecção ativa,Fechado,10969.27,18
+1268,2025-09-14,6,6,Prospecção ativa,Perdido,59597.0,37
+1269,2025-09-18,3,4,Indicação,Prospecção,171671.01,
+1270,2025-09-13,6,4,Indicação,Negociação,72048.55,
+1271,2025-09-12,3,2,Inbound,Fechado,94707.96,68
+1272,2025-09-24,4,5,Prospecção ativa,Negociação,25603.94,
+1273,2025-09-10,4,4,Prospecção ativa,Prospecção,13404.08,
+1274,2025-09-08,6,1,Prospecção ativa,Fechado,49885.35,9
+1275,2025-09-21,1,4,Prospecção ativa,Prospecção,48884.95,
+1276,2025-09-14,2,3,Indicação,Prospecção,82434.84,
+1277,2025-09-20,2,3,Evento,Prospecção,30442.92,
+1278,2025-09-21,2,1,Prospecção ativa,Reunião,17163.87,
+1279,2025-09-13,1,2,Prospecção ativa,Reunião,51556.77,
+1280,2025-09-21,1,4,Inbound,Reunião,29045.2,
+1281,2025-08-31,5,6,Inbound,Prospecção,77819.23,
+1282,2025-09-01,6,5,Inbound,Fechado,40793.53,42
+1283,2025-09-12,2,1,Prospecção ativa,Prospecção,38104.28,
+1284,2025-08-31,2,4,Indicação,Reunião,42470.12,
+1285,2025-08-29,4,6,Prospecção ativa,Fechado,110693.48,36
+1286,2025-09-12,3,4,Indicação,Prospecção,12928.46,
+1287,2025-08-31,1,5,Prospecção ativa,Prospecção,39439.46,
+1288,2025-09-02,4,5,Evento,Reunião,57312.41,
+1289,2025-09-13,3,4,Prospecção ativa,Perdido,198457.08,70
+1290,2025-09-08,6,2,Prospecção ativa,Prospecção,45769.02,
+1291,2025-09-21,1,1,Prospecção ativa,Fechado,21877.55,21
+1292,2025-08-30,4,4,Prospecção ativa,Prospecção,37584.76,
+1293,2025-09-15,4,4,Prospecção ativa,Reunião,25987.78,
+1294,2025-09-09,5,6,Prospecção ativa,Reunião,26400.57,
+1295,2025-09-13,4,2,Parceria,Prospecção,273443.56,
+1296,2025-09-02,2,5,Inbound,Fechado,55476.83,19
+1297,2025-09-15,4,3,Prospecção ativa,Prospecção,45716.97,
+1298,2025-09-18,5,2,Prospecção ativa,Perdido,63980.16,58
+1299,2025-09-06,5,5,Inbound,Fechado,15544.63,23
+1300,2025-09-23,5,5,Inbound,Perdido,207455.5,33
+1301,2025-09-03,1,2,Parceria,Reunião,23281.16,
+1302,2025-09-25,1,3,Prospecção ativa,Prospecção,33467.61,
+1303,2025-09-07,5,1,Prospecção ativa,Reunião,60561.3,
+1304,2025-09-24,5,3,Indicação,Prospecção,219310.76,
+1305,2025-09-15,4,4,Inbound,Perdido,28450.91,31
+1306,2025-09-10,3,2,Parceria,Prospecção,21754.26,
+1307,2025-09-04,1,5,Prospecção ativa,Perdido,17539.58,68
+1308,2025-09-10,1,6,Inbound,Fechado,68193.55,65
+1309,2025-09-13,2,4,Inbound,Prospecção,42849.73,
+1310,2025-09-09,1,5,Evento,Reunião,69535.03,
+1311,2025-09-11,1,1,Prospecção ativa,Prospecção,7466.02,
+1312,2025-09-06,2,6,Inbound,Reunião,77304.1,
+1313,2025-09-20,2,5,Inbound,Perdido,50510.51,31
+1314,2025-09-24,5,2,Inbound,Fechado,40477.58,7
+1315,2025-09-07,3,5,Prospecção ativa,Perdido,38030.32,18
+1316,2025-09-03,6,1,Prospecção ativa,Prospecção,64523.09,
+1317,2025-09-09,4,1,Evento,Prospecção,18489.91,
+1318,2025-09-25,2,6,Inbound,Perdido,20415.98,35
+1319,2025-09-24,2,3,Evento,Perdido,38914.07,51
+1320,2025-09-22,6,5,Prospecção ativa,Prospecção,80906.93,
+1321,2025-09-15,5,2,Parceria,Reunião,55783.9,
+1322,2025-09-08,6,5,Indicação,Prospecção,21790.48,
+1323,2025-09-04,3,2,Indicação,Perdido,13073.99,54
+1324,2025-09-16,4,6,Indicação,Reunião,143607.87,
+1325,2025-08-29,2,4,Indicação,Reunião,21438.19,
+1326,2025-09-03,4,5,Prospecção ativa,Reunião,35166.3,
+1327,2025-09-11,6,4,Indicação,Reunião,51585.56,
+1328,2025-09-10,3,1,Parceria,Prospecção,40760.46,
+1329,2025-09-22,3,5,Prospecção ativa,Proposta,58245.1,
+1330,2025-09-08,1,1,Prospecção ativa,Prospecção,82178.19,
+1331,2025-09-03,4,1,Inbound,Fechado,90848.93,38
+1332,2025-09-02,6,5,Evento,Fechado,89129.71,67
+1333,2025-09-19,4,4,Inbound,Prospecção,59313.98,
+1334,2025-09-22,3,3,Evento,Prospecção,34198.46,
+1335,2025-08-31,3,4,Inbound,Prospecção,23355.53,
+1336,2025-09-09,3,5,Evento,Prospecção,49876.88,
+1337,2025-09-04,1,2,Prospecção ativa,Fechado,18986.85,68
+1338,2025-08-30,3,4,Prospecção ativa,Perdido,95790.04,58
+1339,2025-09-23,1,2,Prospecção ativa,Prospecção,30524.25,
+1340,2025-09-13,6,6,Prospecção ativa,Prospecção,28510.26,
+1341,2025-09-18,1,5,Evento,Prospecção,40623.91,
+1342,2025-09-20,3,5,Parceria,Negociação,21114.33,
+1343,2025-09-17,6,4,Prospecção ativa,Perdido,29946.69,44
+1344,2025-09-22,1,5,Prospecção ativa,Fechado,75854.05,57
+1345,2025-09-05,2,1,Indicação,Perdido,34853.91,74
+1346,2025-09-16,4,1,Prospecção ativa,Perdido,88900.25,17
+1347,2025-09-08,6,6,Prospecção ativa,Perdido,56338.73,62
+1348,2025-09-01,2,5,Prospecção ativa,Perdido,74212.35,67
+1349,2025-09-04,4,3,Inbound,Prospecção,16750.06,
+1350,2025-09-17,4,2,Inbound,Fechado,20953.84,47
+1351,2025-09-01,2,2,Prospecção ativa,Negociação,54704.95,
+1352,2025-09-08,5,4,Indicação,Prospecção,29821.92,
+1353,2025-09-24,4,2,Indicação,Prospecção,11711.36,
+1354,2025-09-19,4,3,Prospecção ativa,Prospecção,44337.36,
+1355,2025-09-13,5,3,Prospecção ativa,Prospecção,42391.65,
+1356,2025-09-22,3,4,Inbound,Reunião,20715.98,
+1357,2025-09-11,4,1,Inbound,Reunião,110032.48,
+1358,2025-09-15,2,4,Inbound,Prospecção,20674.18,
+1359,2025-09-01,5,3,Prospecção ativa,Reunião,66417.59,
+1360,2025-09-11,3,2,Prospecção ativa,Prospecção,27864.86,
+1361,2025-09-01,6,6,Parceria,Prospecção,24224.18,
+1362,2025-09-10,2,4,Indicação,Reunião,17074.09,
+1363,2025-09-03,4,3,Prospecção ativa,Prospecção,107364.77,
+1364,2025-09-19,1,4,Indicação,Fechado,16167.71,71
+1365,2025-08-31,5,5,Inbound,Prospecção,29727.9,
+1366,2025-09-16,6,4,Inbound,Prospecção,73922.26,
+1367,2025-09-14,2,2,Indicação,Prospecção,21259.36,
+1368,2025-09-20,2,3,Prospecção ativa,Fechado,61375.77,37
+1369,2025-09-23,2,4,Indicação,Perdido,10986.01,7
+1370,2025-09-21,1,6,Inbound,Prospecção,15547.84,
+1371,2025-09-06,6,5,Prospecção ativa,Prospecção,60250.66,
+1372,2025-08-29,4,4,Evento,Reunião,186632.87,
+1373,2025-08-30,3,4,Inbound,Reunião,36138.21,
+1374,2025-09-02,3,5,Inbound,Fechado,26551.86,16
+1375,2025-09-12,6,4,Inbound,Prospecção,20905.33,
+1376,2025-09-08,4,6,Prospecção ativa,Perdido,123094.56,44
+1377,2025-09-07,6,2,Indicação,Reunião,52243.45,
+1378,2025-09-23,6,2,Prospecção ativa,Perdido,23570.9,8
+1379,2025-09-06,3,6,Indicação,Prospecção,41830.13,
+1380,2025-09-03,3,6,Prospecção ativa,Prospecção,27394.39,
+1381,2025-09-25,4,6,Prospecção ativa,Perdido,96225.08,46
+1382,2025-09-04,2,2,Prospecção ativa,Prospecção,116238.55,
+1383,2025-09-09,4,4,Indicação,Prospecção,33472.84,
+1384,2025-09-18,1,3,Indicação,Reunião,105315.18,
+1385,2025-10-23,1,4,Indicação,Perdido,51897.73,65
+1386,2025-10-03,1,5,Prospecção ativa,Reunião,29134.64,
+1387,2025-10-05,5,5,Indicação,Reunião,14003.25,
+1388,2025-10-12,1,4,Prospecção ativa,Perdido,52613.71,7
+1389,2025-10-06,4,5,Prospecção ativa,Prospecção,26194.59,
+1390,2025-10-07,6,3,Prospecção ativa,Perdido,48162.81,30
+1391,2025-10-13,1,3,Evento,Perdido,21001.95,30
+1392,2025-10-04,1,2,Prospecção ativa,Fechado,20768.32,26
+1393,2025-10-08,2,2,Inbound,Prospecção,128389.83,
+1394,2025-10-03,3,5,Parceria,Prospecção,216822.75,
+1395,2025-10-06,2,3,Indicação,Prospecção,29866.11,
+1396,2025-10-08,6,3,Evento,Perdido,28815.67,24
+1397,2025-10-12,3,1,Evento,Reunião,6152.41,
+1398,2025-09-28,3,4,Inbound,Fechado,41207.41,20
+1399,2025-09-30,2,2,Prospecção ativa,Reunião,10479.02,
+1400,2025-09-29,6,4,Inbound,Prospecção,39215.93,
+1401,2025-10-17,5,4,Prospecção ativa,Fechado,23727.19,16
+1402,2025-10-08,6,4,Evento,Prospecção,52643.8,
+1403,2025-10-15,1,4,Prospecção ativa,Prospecção,63408.63,
+1404,2025-10-14,3,6,Prospecção ativa,Prospecção,59663.73,
+1405,2025-10-25,3,4,Inbound,Fechado,18357.73,9
+1406,2025-10-02,1,6,Prospecção ativa,Negociação,40783.64,
+1407,2025-10-11,1,5,Evento,Fechado,12233.87,21
+1408,2025-10-15,2,5,Evento,Reunião,161416.37,
+1409,2025-10-11,3,4,Indicação,Prospecção,96710.49,
+1410,2025-09-30,2,6,Indicação,Reunião,92695.2,
+1411,2025-10-07,1,5,Evento,Fechado,13420.02,48
+1412,2025-10-15,4,6,Inbound,Prospecção,46555.86,
+1413,2025-10-20,5,2,Prospecção ativa,Negociação,32551.98,
+1414,2025-10-25,3,2,Inbound,Perdido,36363.92,55
+1415,2025-10-16,1,1,Parceria,Fechado,65027.74,47
+1416,2025-10-11,2,2,Parceria,Prospecção,31504.24,
+1417,2025-10-01,4,1,Prospecção ativa,Prospecção,16316.28,
+1418,2025-10-09,3,3,Evento,Reunião,8954.37,
+1419,2025-10-10,4,1,Parceria,Reunião,30803.06,
+1420,2025-10-05,2,5,Prospecção ativa,Fechado,46941.17,44
+1421,2025-10-09,5,4,Evento,Fechado,133458.51,53
+1422,2025-10-01,2,1,Indicação,Reunião,82134.5,
+1423,2025-10-08,1,1,Prospecção ativa,Prospecção,27063.6,
+1424,2025-10-14,2,2,Prospecção ativa,Fechado,123757.38,60
+1425,2025-10-25,5,4,Prospecção ativa,Prospecção,51830.02,
+1426,2025-10-13,3,2,Prospecção ativa,Reunião,51012.79,
+1427,2025-10-13,6,5,Prospecção ativa,Perdido,13438.47,20
+1428,2025-10-05,2,3,Prospecção ativa,Prospecção,63019.73,
+1429,2025-10-16,3,2,Prospecção ativa,Proposta,197443.47,
+1430,2025-10-18,1,2,Parceria,Reunião,70697.44,
+1431,2025-10-10,3,1,Indicação,Proposta,48112.41,
+1432,2025-10-04,4,5,Prospecção ativa,Reunião,60596.07,
+1433,2025-10-08,3,2,Prospecção ativa,Prospecção,38713.12,
+1434,2025-10-19,1,6,Evento,Prospecção,9904.08,
+1435,2025-10-11,6,1,Parceria,Fechado,44010.92,51
+1436,2025-10-07,4,4,Indicação,Prospecção,110685.49,
+1437,2025-10-02,6,2,Inbound,Reunião,46608.04,
+1438,2025-10-16,5,5,Prospecção ativa,Proposta,24108.45,
+1439,2025-10-19,2,6,Inbound,Prospecção,108633.71,
+1440,2025-10-06,1,4,Prospecção ativa,Prospecção,38267.11,
+1441,2025-10-07,1,1,Prospecção ativa,Prospecção,15339.08,
+1442,2025-10-02,4,2,Inbound,Prospecção,86323.18,
+1443,2025-10-23,2,6,Prospecção ativa,Prospecção,24391.75,
+1444,2025-10-05,3,2,Evento,Reunião,32136.27,
+1445,2025-10-22,3,1,Inbound,Perdido,21732.35,22
+1446,2025-10-15,6,5,Indicação,Reunião,89495.18,
+1447,2025-10-06,1,4,Evento,Reunião,35787.77,
+1448,2025-10-20,6,4,Inbound,Perdido,49016.82,70
+1449,2025-10-24,6,4,Prospecção ativa,Prospecção,77090.97,
+1450,2025-10-21,6,3,Parceria,Prospecção,20716.27,
+1451,2025-10-06,3,1,Prospecção ativa,Prospecção,38373.07,
+1452,2025-10-05,5,4,Inbound,Reunião,73917.93,
+1453,2025-10-24,5,4,Inbound,Prospecção,50264.88,
+1454,2025-10-01,5,6,Parceria,Prospecção,23215.0,
+1455,2025-10-17,4,4,Inbound,Reunião,34801.9,
+1456,2025-10-25,5,1,Parceria,Prospecção,84229.7,
+1457,2025-10-19,1,2,Indicação,Reunião,168321.79,
+1458,2025-10-25,3,3,Evento,Reunião,22389.77,
+1459,2025-09-29,3,4,Inbound,Prospecção,60580.46,
+1460,2025-10-15,5,6,Prospecção ativa,Proposta,79918.33,
+1461,2025-10-17,5,6,Evento,Prospecção,28565.16,
+1462,2025-10-21,1,6,Prospecção ativa,Prospecção,83882.85,
+1463,2025-10-04,3,6,Indicação,Fechado,22496.32,71
+1464,2025-10-20,6,5,Prospecção ativa,Prospecção,13545.32,
+1465,2025-09-30,2,1,Prospecção ativa,Prospecção,90634.89,
+1466,2025-10-06,2,6,Prospecção ativa,Perdido,29959.48,12
+1467,2025-10-05,5,2,Inbound,Proposta,26285.72,
+1468,2025-10-18,2,2,Prospecção ativa,Proposta,31411.94,
+1469,2025-10-16,2,4,Prospecção ativa,Perdido,8864.49,53
+1470,2025-10-23,3,4,Prospecção ativa,Prospecção,91757.09,
+1471,2025-10-09,1,6,Prospecção ativa,Prospecção,42468.82,
+1472,2025-10-23,5,6,Indicação,Reunião,64763.63,
+1473,2025-10-20,6,6,Parceria,Prospecção,24687.57,
+1474,2025-10-24,1,4,Inbound,Perdido,47807.22,14
+1475,2025-10-09,4,6,Prospecção ativa,Prospecção,220721.26,
+1476,2025-10-21,1,6,Indicação,Reunião,18373.33,
+1477,2025-10-19,4,3,Indicação,Prospecção,24175.37,
+1478,2025-10-14,4,2,Inbound,Prospecção,90607.17,
+1479,2025-10-17,1,6,Inbound,Prospecção,58709.09,
+1480,2025-09-30,5,4,Inbound,Prospecção,17834.53,
+1481,2025-10-22,2,2,Prospecção ativa,Prospecção,62336.42,
+1482,2025-10-01,4,5,Inbound,Prospecção,75666.3,
+1483,2025-10-13,2,3,Prospecção ativa,Fechado,19691.04,32
+1484,2025-10-05,3,6,Inbound,Reunião,41412.92,
+1485,2025-10-17,1,5,Prospecção ativa,Perdido,14244.31,10
+1486,2025-10-23,5,5,Prospecção ativa,Perdido,260471.39,19
+1487,2025-10-25,6,2,Indicação,Prospecção,72687.1,
+1488,2025-10-02,4,1,Inbound,Prospecção,71291.54,
+1489,2025-10-03,1,4,Prospecção ativa,Fechado,134879.71,64
+1490,2025-10-01,6,5,Prospecção ativa,Perdido,34164.73,19
+1491,2025-10-25,5,1,Inbound,Perdido,43246.96,48
+1492,2025-10-02,4,2,Prospecção ativa,Prospecção,32932.23,
+1493,2025-10-13,1,4,Prospecção ativa,Prospecção,49181.9,
+1494,2025-10-23,3,6,Inbound,Perdido,124063.15,29
+1495,2025-10-18,3,6,Prospecção ativa,Reunião,31937.84,
+1496,2025-10-15,1,6,Evento,Prospecção,41670.77,
+1497,2025-10-09,6,6,Prospecção ativa,Fechado,17881.5,70
+1498,2025-10-04,5,6,Inbound,Perdido,30803.5,56
+1499,2025-10-24,2,3,Parceria,Perdido,89396.75,46
+1500,2025-10-04,6,6,Parceria,Perdido,69142.15,69
+1501,2025-10-06,5,1,Inbound,Reunião,33050.63,
+1502,2025-10-05,1,6,Prospecção ativa,Reunião,12033.99,
+1503,2025-10-03,6,3,Parceria,Prospecção,57002.09,
+1504,2025-10-07,3,5,Prospecção ativa,Prospecção,12308.24,
+1505,2025-10-04,1,5,Evento,Fechado,34297.84,15
+1506,2025-10-05,4,5,Prospecção ativa,Prospecção,29053.72,
+1507,2025-10-19,5,2,Inbound,Prospecção,27203.72,
+1508,2025-10-12,2,6,Prospecção ativa,Reunião,40509.46,
+1509,2025-10-18,2,3,Inbound,Reunião,19252.6,
+1510,2025-10-14,3,5,Prospecção ativa,Fechado,41094.65,28
+1511,2025-10-21,3,3,Prospecção ativa,Prospecção,28733.69,
+1512,2025-10-25,2,6,Prospecção ativa,Perdido,46621.9,56
+1513,2025-10-12,6,2,Inbound,Prospecção,19558.43,
+1514,2025-10-02,4,5,Evento,Proposta,33083.11,
+1515,2025-10-03,3,6,Prospecção ativa,Prospecção,17185.73,
+1516,2025-10-20,5,2,Parceria,Reunião,21331.65,
+1517,2025-10-11,4,6,Indicação,Prospecção,37388.34,
+1518,2025-10-19,4,2,Inbound,Fechado,164558.71,53
+1519,2025-10-12,5,4,Prospecção ativa,Perdido,90222.05,32
+1520,2025-10-04,3,5,Evento,Prospecção,107990.81,
+1521,2025-10-12,1,6,Prospecção ativa,Prospecção,109879.29,
+1522,2025-10-18,4,5,Inbound,Perdido,90351.86,74
+1523,2025-10-21,6,1,Inbound,Prospecção,77703.08,
+1524,2025-10-09,2,6,Prospecção ativa,Reunião,5749.51,
+1525,2025-10-16,4,4,Prospecção ativa,Perdido,72054.83,22
+1526,2025-10-15,5,4,Prospecção ativa,Prospecção,3846.53,
+1527,2025-10-20,2,1,Inbound,Perdido,31356.99,28
+1528,2025-10-22,1,5,Inbound,Prospecção,152622.38,
+1529,2025-10-03,4,1,Parceria,Prospecção,85061.3,
+1530,2025-09-30,3,1,Prospecção ativa,Prospecção,51228.07,
+1531,2025-10-23,1,3,Inbound,Prospecção,35334.84,
+1532,2025-10-25,3,2,Indicação,Prospecção,30327.21,
+1533,2025-10-18,2,6,Prospecção ativa,Negociação,37849.33,
+1534,2025-10-15,1,2,Evento,Prospecção,29226.75,
+1535,2025-10-13,4,4,Prospecção ativa,Prospecção,58761.51,
+1536,2025-10-23,5,4,Prospecção ativa,Reunião,75345.34,
+1537,2025-10-13,3,3,Prospecção ativa,Reunião,62654.88,
+1538,2025-10-03,3,1,Prospecção ativa,Prospecção,48007.67,
+1539,2025-10-18,4,6,Evento,Prospecção,55722.3,
+1540,2025-10-21,1,2,Prospecção ativa,Prospecção,18100.96,
+1541,2025-10-14,2,4,Evento,Prospecção,39317.05,
+1542,2025-10-13,3,6,Inbound,Prospecção,25481.38,
+1543,2025-10-15,5,2,Inbound,Prospecção,20508.48,
+1544,2025-10-08,2,2,Prospecção ativa,Prospecção,25718.7,
+1545,2025-10-18,3,2,Prospecção ativa,Prospecção,76518.85,
+1546,2025-10-18,6,3,Prospecção ativa,Perdido,71479.66,64
+1547,2025-09-28,6,6,Prospecção ativa,Prospecção,92867.57,
+1548,2025-10-19,5,6,Parceria,Prospecção,61648.47,
+1549,2025-10-09,6,4,Prospecção ativa,Perdido,10186.47,59
+1550,2025-10-12,4,3,Parceria,Prospecção,124602.52,
+1551,2025-10-12,4,2,Prospecção ativa,Prospecção,36096.6,
+1552,2025-10-02,3,4,Parceria,Prospecção,35198.4,
+1553,2025-10-23,6,2,Prospecção ativa,Prospecção,38219.36,
+1554,2025-10-04,1,4,Prospecção ativa,Reunião,43572.67,
+1555,2025-10-13,5,6,Indicação,Reunião,38225.94,
+1556,2025-10-09,1,1,Parceria,Prospecção,47173.31,
+1557,2025-10-14,4,2,Prospecção ativa,Perdido,36169.41,23
+1558,2025-10-14,3,3,Inbound,Prospecção,84379.9,
+1559,2025-10-13,1,1,Prospecção ativa,Fechado,80498.48,67
+1560,2025-10-23,3,5,Prospecção ativa,Prospecção,114616.55,
+1561,2025-10-20,5,5,Prospecção ativa,Prospecção,39038.69,
+1562,2025-09-28,3,5,Evento,Perdido,54948.82,56
+1563,2025-10-22,2,3,Inbound,Reunião,38426.73,
+1564,2025-09-28,3,3,Evento,Fechado,52347.06,31
+1565,2025-10-17,5,1,Prospecção ativa,Reunião,42658.49,
+1566,2025-10-05,4,4,Inbound,Prospecção,28960.18,
+1567,2025-10-07,1,1,Inbound,Prospecção,14573.12,
+1568,2025-10-02,4,6,Prospecção ativa,Perdido,14938.73,43
+1569,2025-10-03,5,2,Prospecção ativa,Fechado,34030.25,62
+1570,2025-10-18,3,4,Prospecção ativa,Prospecção,102806.58,
+1571,2025-10-08,5,5,Prospecção ativa,Reunião,69299.27,
+1572,2025-09-30,2,2,Prospecção ativa,Reunião,17660.29,
+1573,2025-10-30,4,3,Inbound,Perdido,83567.25,21
+1574,2025-11-21,3,2,Prospecção ativa,Prospecção,43405.03,
+1575,2025-11-23,6,2,Indicação,Reunião,20231.11,
+1576,2025-11-09,6,6,Prospecção ativa,Perdido,20031.1,11
+1577,2025-11-03,2,5,Indicação,Perdido,81006.97,26
+1578,2025-11-14,1,6,Inbound,Fechado,15085.36,49
+1579,2025-11-03,3,3,Prospecção ativa,Prospecção,35875.17,
+1580,2025-11-17,6,5,Inbound,Fechado,80937.02,45
+1581,2025-11-23,6,6,Prospecção ativa,Prospecção,25039.08,
+1582,2025-11-17,6,2,Indicação,Prospecção,20914.76,
+1583,2025-11-06,1,2,Evento,Prospecção,32430.58,
+1584,2025-11-09,5,2,Parceria,Perdido,17676.1,31
+1585,2025-11-10,6,3,Prospecção ativa,Proposta,28411.52,
+1586,2025-11-22,2,1,Parceria,Prospecção,51086.52,
+1587,2025-11-12,2,1,Prospecção ativa,Prospecção,24171.19,
+1588,2025-11-19,5,3,Prospecção ativa,Prospecção,36419.75,
+1589,2025-11-01,2,1,Prospecção ativa,Fechado,177912.31,42
+1590,2025-11-19,3,6,Indicação,Prospecção,17318.05,
+1591,2025-11-24,2,2,Inbound,Prospecção,70880.03,
+1592,2025-11-14,6,4,Inbound,Prospecção,62153.01,
+1593,2025-10-30,5,3,Indicação,Perdido,43340.64,51
+1594,2025-11-10,2,5,Prospecção ativa,Negociação,39520.31,
+1595,2025-11-08,4,1,Inbound,Prospecção,28697.63,
+1596,2025-11-11,4,5,Evento,Perdido,52915.69,27
+1597,2025-11-24,5,2,Parceria,Prospecção,80181.57,
+1598,2025-11-23,4,1,Parceria,Fechado,123593.0,36
+1599,2025-11-18,6,3,Indicação,Reunião,47319.85,
+1600,2025-11-04,5,3,Inbound,Prospecção,49975.89,
+1601,2025-11-19,2,6,Prospecção ativa,Prospecção,40396.78,
+1602,2025-11-01,1,6,Parceria,Perdido,22054.34,16
+1603,2025-10-30,3,4,Parceria,Perdido,33440.94,61
+1604,2025-11-16,5,4,Inbound,Prospecção,40134.43,
+1605,2025-11-05,6,4,Evento,Perdido,39623.6,11
+1606,2025-11-12,1,4,Prospecção ativa,Perdido,17286.28,50
+1607,2025-11-04,5,4,Prospecção ativa,Reunião,71856.51,
+1608,2025-11-10,1,1,Inbound,Prospecção,50616.19,
+1609,2025-11-13,4,1,Indicação,Reunião,5896.79,
+1610,2025-11-17,6,1,Prospecção ativa,Fechado,50360.12,26
+1611,2025-11-23,1,2,Indicação,Perdido,20588.06,45
+1612,2025-11-02,2,3,Evento,Prospecção,38952.8,
+1613,2025-11-22,6,1,Prospecção ativa,Reunião,149407.77,
+1614,2025-11-11,4,3,Inbound,Reunião,90219.28,
+1615,2025-11-14,1,4,Indicação,Fechado,29556.26,38
+1616,2025-11-01,1,1,Prospecção ativa,Prospecção,58832.13,
+1617,2025-11-14,3,5,Prospecção ativa,Reunião,20138.1,
+1618,2025-11-14,1,2,Prospecção ativa,Reunião,32084.77,
+1619,2025-11-13,1,1,Indicação,Perdido,21275.21,34
+1620,2025-11-03,6,4,Indicação,Negociação,68786.12,
+1621,2025-11-21,1,4,Indicação,Prospecção,44938.62,
+1622,2025-11-21,4,6,Prospecção ativa,Fechado,99686.22,35
+1623,2025-11-20,2,4,Inbound,Prospecção,164899.28,
+1624,2025-11-21,6,2,Prospecção ativa,Perdido,52500.01,25
+1625,2025-11-21,6,1,Prospecção ativa,Proposta,23293.73,
+1626,2025-11-07,3,4,Indicação,Reunião,88932.82,
+1627,2025-11-18,5,5,Inbound,Prospecção,38429.7,
+1628,2025-11-12,3,5,Indicação,Prospecção,25932.32,
+1629,2025-11-05,3,5,Indicação,Reunião,134227.01,
+1630,2025-11-08,3,2,Evento,Fechado,97110.86,24
+1631,2025-11-22,6,3,Prospecção ativa,Prospecção,74004.14,
+1632,2025-11-03,4,5,Indicação,Reunião,28103.75,
+1633,2025-11-16,6,3,Prospecção ativa,Prospecção,39926.98,
+1634,2025-11-12,6,3,Parceria,Fechado,18488.43,57
+1635,2025-10-28,1,2,Evento,Perdido,93454.41,60
+1636,2025-11-03,3,1,Parceria,Prospecção,39534.9,
+1637,2025-11-10,4,3,Prospecção ativa,Perdido,74468.69,75
+1638,2025-11-05,2,1,Parceria,Prospecção,43761.13,
+1639,2025-11-07,5,6,Prospecção ativa,Perdido,20519.86,37
+1640,2025-11-01,1,5,Indicação,Prospecção,28919.92,
+1641,2025-10-28,2,1,Indicação,Prospecção,21145.46,
+1642,2025-11-10,2,2,Indicação,Fechado,24684.86,56
+1643,2025-11-11,2,2,Prospecção ativa,Reunião,30227.3,
+1644,2025-11-09,5,4,Prospecção ativa,Prospecção,12564.94,
+1645,2025-11-10,5,3,Prospecção ativa,Perdido,23128.07,55
+1646,2025-11-02,4,2,Prospecção ativa,Proposta,11286.76,
+1647,2025-10-28,6,5,Prospecção ativa,Prospecção,29514.34,
+1648,2025-11-09,5,3,Prospecção ativa,Fechado,35466.66,41
+1649,2025-11-08,3,4,Prospecção ativa,Perdido,15297.63,13
+1650,2025-11-21,2,1,Inbound,Fechado,41924.39,26
+1651,2025-11-06,2,4,Prospecção ativa,Prospecção,24189.11,
+1652,2025-11-13,1,2,Evento,Prospecção,61741.82,
+1653,2025-11-24,6,2,Prospecção ativa,Fechado,10195.48,75
+1654,2025-10-31,4,5,Inbound,Prospecção,40839.43,
+1655,2025-11-13,1,4,Prospecção ativa,Negociação,45791.97,
+1656,2025-11-04,4,2,Inbound,Prospecção,13312.8,
+1657,2025-10-29,1,4,Prospecção ativa,Perdido,35532.84,73
+1658,2025-11-08,5,5,Inbound,Prospecção,79174.76,
+1659,2025-11-10,2,5,Evento,Negociação,32348.04,
+1660,2025-10-28,3,4,Prospecção ativa,Perdido,100083.52,45
+1661,2025-11-09,2,2,Prospecção ativa,Fechado,27429.19,66
+1662,2025-11-01,4,1,Prospecção ativa,Reunião,17684.72,
+1663,2025-11-08,4,4,Evento,Prospecção,18605.39,
+1664,2025-11-23,5,5,Indicação,Prospecção,99823.31,
+1665,2025-11-08,3,2,Prospecção ativa,Perdido,12651.23,73
+1666,2025-11-08,1,4,Prospecção ativa,Prospecção,35063.59,
+1667,2025-11-06,3,1,Evento,Prospecção,33648.16,
+1668,2025-11-18,5,6,Inbound,Reunião,18679.27,
+1669,2025-11-20,6,6,Prospecção ativa,Reunião,17161.83,
+1670,2025-11-09,2,1,Prospecção ativa,Fechado,32280.64,33
+1671,2025-10-28,1,2,Evento,Fechado,39770.67,65
+1672,2025-11-22,3,5,Inbound,Perdido,74975.42,49
+1673,2025-11-17,6,3,Indicação,Prospecção,114903.03,
+1674,2025-11-18,3,5,Inbound,Reunião,35706.91,
+1675,2025-11-13,3,4,Parceria,Prospecção,9759.8,
+1676,2025-11-22,3,1,Evento,Prospecção,70790.99,
+1677,2025-11-04,4,2,Parceria,Prospecção,40651.9,
+1678,2025-11-09,4,5,Prospecção ativa,Perdido,4617.13,62
+1679,2025-11-09,4,2,Prospecção ativa,Prospecção,28576.41,
+1680,2025-11-06,2,4,Evento,Reunião,48596.71,
+1681,2025-11-24,2,3,Prospecção ativa,Prospecção,23753.36,
+1682,2025-11-15,4,1,Prospecção ativa,Reunião,18252.79,
+1683,2025-10-30,6,6,Prospecção ativa,Fechado,158900.8,52
+1684,2025-11-18,5,1,Prospecção ativa,Prospecção,31971.4,
+1685,2025-11-15,1,1,Inbound,Prospecção,24908.6,
+1686,2025-11-09,4,1,Prospecção ativa,Reunião,9671.68,
+1687,2025-11-01,1,4,Inbound,Reunião,53349.11,
+1688,2025-11-16,2,6,Prospecção ativa,Fechado,11325.03,46
+1689,2025-11-06,6,6,Evento,Reunião,52625.82,
+1690,2025-11-11,2,6,Prospecção ativa,Fechado,37150.84,16
+1691,2025-11-06,3,6,Prospecção ativa,Perdido,90767.47,45
+1692,2025-11-19,2,4,Inbound,Fechado,18808.53,66
+1693,2025-11-18,4,6,Evento,Reunião,118008.84,
+1694,2025-11-18,3,5,Evento,Reunião,22548.6,
+1695,2025-10-30,4,3,Prospecção ativa,Prospecção,17248.41,
+1696,2025-11-05,2,6,Prospecção ativa,Fechado,50161.12,20
+1697,2025-11-12,5,2,Prospecção ativa,Reunião,74222.72,
+1698,2025-11-13,4,5,Parceria,Prospecção,51820.18,
+1699,2025-11-20,1,4,Parceria,Prospecção,37110.8,
+1700,2025-10-28,4,5,Inbound,Prospecção,30660.73,
+1701,2025-11-11,5,5,Prospecção ativa,Fechado,49193.6,36
+1702,2025-11-18,5,3,Prospecção ativa,Perdido,63029.4,60
+1703,2025-10-28,5,6,Inbound,Prospecção,21509.53,
+1704,2025-10-29,4,5,Prospecção ativa,Prospecção,29461.46,
+1705,2025-11-04,4,5,Inbound,Reunião,13418.67,
+1706,2025-11-07,6,2,Parceria,Perdido,74406.71,60
+1707,2025-11-02,4,2,Inbound,Reunião,79441.47,
+1708,2025-10-30,2,1,Evento,Proposta,16210.39,
+1709,2025-10-31,5,5,Indicação,Reunião,29402.7,
+1710,2025-11-22,1,3,Prospecção ativa,Prospecção,43379.82,
+1711,2025-10-28,5,1,Parceria,Perdido,30037.34,56
+1712,2025-11-22,4,1,Evento,Prospecção,34518.3,
+1713,2025-11-16,6,4,Inbound,Prospecção,14399.16,
+1714,2025-11-21,4,5,Inbound,Reunião,37766.76,
+1715,2025-11-08,1,6,Parceria,Prospecção,20560.61,
+1716,2025-11-07,4,1,Prospecção ativa,Perdido,37176.05,50
+1717,2025-10-31,5,1,Inbound,Prospecção,19813.75,
+1718,2025-11-10,3,1,Evento,Perdido,24311.77,26
+1719,2025-11-05,3,4,Parceria,Prospecção,28301.68,
+1720,2025-11-20,3,4,Prospecção ativa,Prospecção,18601.92,
+1721,2025-11-24,2,5,Inbound,Prospecção,33008.71,
+1722,2025-11-05,3,3,Evento,Perdido,6543.35,17
+1723,2025-11-22,6,5,Parceria,Prospecção,75559.04,
+1724,2025-11-18,3,1,Evento,Prospecção,29725.61,
+1725,2025-11-05,6,1,Prospecção ativa,Reunião,35051.15,
+1726,2025-11-02,5,5,Evento,Perdido,34863.52,23
+1727,2025-11-02,6,6,Indicação,Prospecção,9697.25,
+1728,2025-11-21,2,4,Indicação,Perdido,42383.35,58
+1729,2025-11-15,4,5,Prospecção ativa,Reunião,17448.62,
+1730,2025-11-17,5,4,Prospecção ativa,Perdido,68272.48,22
+1731,2025-11-18,2,2,Inbound,Fechado,29027.89,7
+1732,2025-11-17,2,6,Prospecção ativa,Prospecção,33885.5,
+1733,2025-11-11,2,2,Inbound,Prospecção,81072.86,
+1734,2025-11-10,4,6,Indicação,Reunião,68799.11,
+1735,2025-11-09,3,2,Evento,Prospecção,60439.34,
+1736,2025-11-05,4,1,Prospecção ativa,Proposta,78560.78,
+1737,2025-11-03,4,1,Evento,Fechado,87677.94,65
+1738,2025-11-08,3,6,Prospecção ativa,Reunião,22688.88,
+1739,2025-11-11,2,1,Inbound,Prospecção,48335.34,
+1740,2025-11-01,1,3,Inbound,Reunião,16996.98,
+1741,2025-11-22,3,6,Prospecção ativa,Reunião,26315.93,
+1742,2025-11-18,5,5,Indicação,Prospecção,172319.0,
+1743,2025-11-13,1,2,Parceria,Reunião,47119.04,
+1744,2025-10-28,4,2,Prospecção ativa,Prospecção,65783.39,
+1745,2025-11-19,3,5,Prospecção ativa,Reunião,54163.22,
+1746,2025-10-31,4,4,Inbound,Prospecção,8217.63,
+1747,2025-11-08,4,2,Indicação,Perdido,77862.63,12
+1748,2025-11-03,4,4,Indicação,Prospecção,50107.93,
+1749,2025-11-04,6,2,Prospecção ativa,Perdido,47035.07,39
+1750,2025-11-22,5,5,Inbound,Prospecção,21259.18,
+1751,2025-11-05,5,2,Inbound,Prospecção,67547.32,
+1752,2025-11-10,3,1,Prospecção ativa,Prospecção,85535.95,
+1753,2025-11-10,6,3,Parceria,Prospecção,43768.03,
+1754,2025-11-20,1,6,Indicação,Prospecção,23113.97,
+1755,2025-10-29,6,4,Prospecção ativa,Perdido,157155.73,45
+1756,2025-11-23,6,4,Prospecção ativa,Reunião,38790.87,
+1757,2025-11-08,1,5,Prospecção ativa,Prospecção,35883.36,
+1758,2025-11-02,2,1,Prospecção ativa,Perdido,42556.32,74
+1759,2025-11-15,5,3,Evento,Reunião,44252.73,
+1760,2025-11-11,4,2,Inbound,Prospecção,27335.22,
+1761,2025-11-03,6,1,Prospecção ativa,Reunião,38187.81,
+1762,2025-11-15,1,6,Prospecção ativa,Reunião,54294.3,
+1763,2025-11-14,4,4,Parceria,Prospecção,57155.22,
+1764,2025-11-13,2,5,Evento,Prospecção,110222.38,
+1765,2025-10-30,2,5,Indicação,Fechado,22704.34,61
+1766,2025-11-12,2,2,Evento,Reunião,42683.96,
+1767,2025-10-30,4,6,Inbound,Reunião,34273.38,
+1768,2025-11-24,3,1,Prospecção ativa,Perdido,15646.19,17
+1769,2025-10-30,6,2,Indicação,Prospecção,19096.4,
+1770,2025-11-17,3,1,Inbound,Prospecção,64897.79,
+1771,2025-11-08,3,4,Inbound,Prospecção,40428.23,
+1772,2025-11-06,3,2,Prospecção ativa,Prospecção,54436.38,
+1773,2025-11-12,3,4,Indicação,Prospecção,19582.08,
+1774,2025-10-29,3,4,Indicação,Fechado,249070.67,55
+1775,2025-11-08,6,3,Prospecção ativa,Prospecção,28554.05,
+1776,2025-11-09,5,1,Prospecção ativa,Fechado,55686.95,28
+1777,2025-11-22,5,4,Inbound,Prospecção,13124.82,
+1778,2025-12-04,4,5,Evento,Prospecção,81776.64,
+1779,2025-11-27,5,6,Parceria,Prospecção,41689.44,
+1780,2025-11-28,3,1,Parceria,Prospecção,20442.36,
+1781,2025-12-14,5,6,Prospecção ativa,Prospecção,38991.05,
+1782,2025-12-13,2,4,Inbound,Reunião,33850.61,
+1783,2025-12-18,1,2,Inbound,Prospecção,29205.57,
+1784,2025-12-15,6,6,Inbound,Negociação,87558.76,
+1785,2025-11-30,3,3,Prospecção ativa,Prospecção,72036.41,
+1786,2025-12-17,4,2,Prospecção ativa,Prospecção,14960.24,
+1787,2025-12-04,6,6,Prospecção ativa,Perdido,60435.12,46
+1788,2025-12-10,3,3,Indicação,Prospecção,63989.69,
+1789,2025-11-27,2,6,Prospecção ativa,Reunião,46269.29,
+1790,2025-12-05,3,6,Parceria,Reunião,8152.58,
+1791,2025-12-08,2,5,Prospecção ativa,Reunião,33722.36,
+1792,2025-12-01,1,1,Prospecção ativa,Prospecção,45296.57,
+1793,2025-12-22,1,5,Prospecção ativa,Prospecção,27815.96,
+1794,2025-12-18,2,4,Prospecção ativa,Negociação,160510.59,
+1795,2025-12-13,4,3,Parceria,Reunião,72841.06,
+1796,2025-11-27,1,2,Prospecção ativa,Reunião,47404.15,
+1797,2025-12-10,1,5,Prospecção ativa,Prospecção,82663.65,
+1798,2025-12-09,3,4,Inbound,Reunião,112307.25,
+1799,2025-12-20,4,1,Evento,Prospecção,28089.37,
+1800,2025-12-08,2,1,Prospecção ativa,Prospecção,61188.23,
+1801,2025-11-30,5,3,Prospecção ativa,Perdido,70041.41,28
+1802,2025-12-23,6,2,Parceria,Prospecção,40462.37,
+1803,2025-12-11,3,3,Prospecção ativa,Perdido,14384.75,12
+1804,2025-12-23,3,6,Prospecção ativa,Prospecção,2637.6,
+1805,2025-12-20,1,5,Inbound,Perdido,21446.78,18
+1806,2025-12-23,1,4,Prospecção ativa,Perdido,23522.01,50
+1807,2025-12-08,1,4,Indicação,Perdido,90146.44,33
+1808,2025-12-13,3,3,Inbound,Perdido,42819.75,31
+1809,2025-12-07,3,2,Indicação,Prospecção,73778.79,
+1810,2025-12-01,4,1,Prospecção ativa,Prospecção,47487.1,
+1811,2025-11-30,6,3,Indicação,Prospecção,46293.41,
+1812,2025-12-08,5,5,Inbound,Prospecção,28655.96,
+1813,2025-11-27,6,4,Parceria,Prospecção,6871.14,
+1814,2025-12-19,5,5,Parceria,Reunião,131728.25,
+1815,2025-12-17,5,5,Inbound,Prospecção,13292.71,
+1816,2025-12-01,5,3,Indicação,Prospecção,44520.7,
+1817,2025-12-15,1,3,Prospecção ativa,Proposta,24919.43,
+1818,2025-12-03,1,2,Evento,Prospecção,7912.99,
+1819,2025-12-21,4,4,Indicação,Prospecção,11686.0,
+1820,2025-12-11,4,1,Inbound,Perdido,49201.5,53
+1821,2025-12-17,2,5,Prospecção ativa,Prospecção,301344.84,
+1822,2025-12-06,1,3,Parceria,Prospecção,22619.34,
+1823,2025-12-19,5,5,Prospecção ativa,Reunião,74277.85,
+1824,2025-12-21,3,5,Inbound,Perdido,30821.56,16
+1825,2025-12-23,2,1,Indicação,Prospecção,71394.91,
+1826,2025-12-07,1,3,Evento,Prospecção,34434.23,
+1827,2025-12-15,3,5,Prospecção ativa,Prospecção,7014.5,
+1828,2025-11-27,1,6,Evento,Perdido,79439.72,16
+1829,2025-11-29,6,2,Evento,Reunião,12308.14,
+1830,2025-12-16,6,3,Prospecção ativa,Prospecção,15240.53,
+1831,2025-12-02,6,5,Prospecção ativa,Prospecção,35459.36,
+1832,2025-12-01,1,6,Prospecção ativa,Prospecção,33178.14,
+1833,2025-12-09,2,1,Inbound,Perdido,48487.45,18
+1834,2025-12-20,4,6,Inbound,Fechado,76412.58,40
+1835,2025-11-27,4,5,Inbound,Reunião,19723.14,
+1836,2025-11-29,2,3,Prospecção ativa,Prospecção,31624.41,
+1837,2025-11-29,4,1,Prospecção ativa,Prospecção,32927.38,
+1838,2025-12-10,2,5,Parceria,Perdido,19516.13,44
+1839,2025-12-06,3,5,Prospecção ativa,Prospecção,80247.39,
+1840,2025-12-01,4,3,Indicação,Prospecção,19535.83,
+1841,2025-11-28,2,4,Prospecção ativa,Fechado,17006.74,70
+1842,2025-12-18,5,2,Parceria,Reunião,174342.36,
+1843,2025-12-23,5,5,Evento,Perdido,50189.86,69
+1844,2025-12-22,6,6,Inbound,Proposta,60508.21,
+1845,2025-12-24,5,2,Indicação,Prospecção,33586.88,
+1846,2025-12-15,4,6,Prospecção ativa,Prospecção,60234.47,
+1847,2025-12-10,4,6,Parceria,Perdido,116915.34,25
+1848,2025-12-24,1,3,Inbound,Perdido,23250.3,27
+1849,2025-11-29,4,6,Evento,Reunião,43956.68,
+1850,2025-11-30,6,3,Prospecção ativa,Proposta,11156.21,
+1851,2025-12-07,5,4,Parceria,Prospecção,150656.0,
+1852,2025-12-14,6,3,Prospecção ativa,Prospecção,51461.25,
+1853,2025-12-24,1,2,Prospecção ativa,Prospecção,29546.03,
+1854,2025-12-19,6,3,Indicação,Perdido,74680.57,15
+1855,2025-12-17,1,3,Prospecção ativa,Prospecção,51950.41,
+1856,2025-12-21,1,6,Inbound,Reunião,19017.63,
+1857,2025-12-11,4,4,Prospecção ativa,Prospecção,49369.15,
+1858,2025-12-16,4,3,Prospecção ativa,Perdido,35331.62,70
+1859,2025-12-09,5,2,Evento,Prospecção,34112.08,
+1860,2025-12-24,2,2,Prospecção ativa,Prospecção,38896.99,
+1861,2025-12-22,6,5,Prospecção ativa,Perdido,18231.19,10
+1862,2025-12-18,3,4,Prospecção ativa,Prospecção,69867.06,
+1863,2025-11-27,6,1,Prospecção ativa,Prospecção,7748.35,
+1864,2025-12-24,3,3,Prospecção ativa,Prospecção,28618.12,
+1865,2025-12-03,2,3,Evento,Prospecção,23463.62,
+1866,2025-12-01,6,5,Inbound,Prospecção,73376.44,
+1867,2025-12-15,1,3,Prospecção ativa,Reunião,77499.8,
+1868,2025-12-21,3,6,Parceria,Reunião,31503.16,
+1869,2025-12-15,2,4,Parceria,Reunião,24000.6,
+1870,2025-12-18,3,1,Prospecção ativa,Prospecção,40664.15,
+1871,2025-12-09,3,3,Prospecção ativa,Prospecção,70050.68,
+1872,2025-12-24,5,3,Prospecção ativa,Proposta,25839.37,
+1873,2025-12-17,5,1,Evento,Prospecção,46747.51,
+1874,2025-12-03,5,6,Prospecção ativa,Reunião,17364.66,
+1875,2025-12-09,3,1,Prospecção ativa,Fechado,63874.69,34
+1876,2025-12-23,4,4,Inbound,Prospecção,36341.91,
+1877,2025-11-27,5,3,Parceria,Reunião,69077.45,
+1878,2025-12-21,1,1,Inbound,Perdido,43027.72,23
+1879,2025-12-21,4,1,Prospecção ativa,Reunião,51024.64,
+1880,2025-12-08,4,2,Evento,Prospecção,93708.45,
+1881,2025-12-21,4,4,Prospecção ativa,Reunião,41768.17,
+1882,2025-12-11,5,4,Prospecção ativa,Prospecção,8235.21,
+1883,2025-12-13,3,6,Evento,Reunião,67398.88,
+1884,2025-12-08,3,6,Evento,Perdido,20155.75,36
+1885,2025-11-29,2,2,Inbound,Prospecção,28911.51,
+1886,2025-12-03,1,3,Prospecção ativa,Perdido,25473.95,45
+1887,2025-12-06,5,5,Inbound,Perdido,106277.62,63
+1888,2025-12-20,3,6,Prospecção ativa,Prospecção,85606.18,
+1889,2025-11-29,5,2,Evento,Perdido,25584.94,7
+1890,2025-12-17,3,5,Prospecção ativa,Fechado,27888.87,66
+1891,2025-12-08,1,5,Prospecção ativa,Fechado,38648.41,53
+1892,2025-12-14,6,3,Indicação,Reunião,93276.16,
+1893,2025-12-16,1,5,Evento,Prospecção,66433.94,
+1894,2025-12-18,5,2,Inbound,Fechado,16024.64,15
+1895,2025-12-11,6,2,Prospecção ativa,Prospecção,30612.52,
+1896,2025-12-15,5,5,Prospecção ativa,Fechado,8746.39,16
+1897,2025-12-17,3,2,Indicação,Reunião,28179.46,
+1898,2025-12-04,5,5,Prospecção ativa,Prospecção,26259.05,
+1899,2025-12-12,6,6,Indicação,Prospecção,39712.22,
+1900,2025-12-09,3,2,Parceria,Prospecção,26579.97,
+1901,2025-12-22,4,5,Inbound,Reunião,96441.3,
+1902,2025-12-15,4,1,Prospecção ativa,Fechado,105971.94,74
+1903,2025-12-12,6,1,Prospecção ativa,Prospecção,64476.84,
+1904,2025-12-14,5,2,Prospecção ativa,Reunião,21063.12,
+1905,2025-12-20,1,5,Prospecção ativa,Perdido,143447.88,66
+1906,2025-12-13,5,5,Evento,Reunião,98210.59,
+1907,2025-12-08,6,5,Prospecção ativa,Proposta,23056.78,
+1908,2025-11-29,5,5,Prospecção ativa,Proposta,122327.32,
+1909,2025-12-24,1,1,Inbound,Prospecção,50641.33,
+1910,2025-12-03,4,3,Inbound,Prospecção,14490.58,
+1911,2025-12-03,1,5,Prospecção ativa,Perdido,22807.59,22
+1912,2025-12-24,6,6,Parceria,Reunião,23765.49,
+1913,2025-12-21,6,6,Prospecção ativa,Fechado,31302.55,74
+1914,2025-12-21,4,2,Prospecção ativa,Prospecção,47224.82,
+1915,2025-12-07,2,5,Prospecção ativa,Reunião,54403.39,
+1916,2025-12-13,1,2,Inbound,Perdido,48419.94,50
+1917,2025-12-24,1,5,Inbound,Prospecção,21351.81,
+1918,2025-12-01,1,5,Prospecção ativa,Prospecção,106823.82,
+1919,2025-12-09,1,6,Inbound,Reunião,76393.0,
+1920,2025-12-08,2,6,Indicação,Prospecção,63647.36,
+1921,2025-12-11,1,2,Prospecção ativa,Fechado,34326.37,27
+1922,2025-12-12,2,5,Indicação,Negociação,21139.78,
+1923,2025-11-27,4,2,Prospecção ativa,Prospecção,83143.49,
+1924,2025-11-30,3,3,Prospecção ativa,Prospecção,152734.65,
+1925,2025-12-17,1,2,Inbound,Prospecção,15121.04,
+1926,2025-12-09,4,5,Parceria,Prospecção,8257.81,
+1927,2025-12-06,5,1,Prospecção ativa,Prospecção,69520.58,
+1928,2025-12-06,4,2,Parceria,Reunião,38202.1,
+1929,2025-11-28,5,1,Inbound,Prospecção,40904.03,
+1930,2025-11-27,6,4,Indicação,Perdido,16327.73,8
+1931,2025-12-13,1,6,Inbound,Negociação,65507.83,
+1932,2025-12-03,5,1,Prospecção ativa,Perdido,126711.29,32
+1933,2025-12-22,4,2,Prospecção ativa,Fechado,167519.74,64
+1934,2025-12-10,6,4,Indicação,Fechado,99389.55,27
+1935,2025-12-23,4,3,Evento,Prospecção,36478.18,
+1936,2025-12-08,5,1,Indicação,Prospecção,65438.94,
+1937,2025-11-28,1,3,Prospecção ativa,Negociação,56473.47,
+1938,2025-11-30,3,1,Prospecção ativa,Prospecção,51091.01,
+1939,2025-12-14,1,6,Indicação,Prospecção,96714.55,
+1940,2025-12-15,1,3,Prospecção ativa,Prospecção,40631.26,
+1941,2025-12-06,6,5,Evento,Prospecção,28481.72,
+1942,2025-12-12,6,2,Inbound,Proposta,28517.62,
+1943,2025-12-06,1,4,Parceria,Prospecção,16676.55,
+1944,2025-11-28,4,4,Indicação,Reunião,73064.04,
+1945,2025-12-03,6,6,Parceria,Prospecção,53819.95,
+1946,2025-11-30,5,4,Evento,Reunião,22241.83,
+1947,2025-11-28,5,4,Evento,Fechado,10790.72,10
+1948,2025-12-17,6,6,Prospecção ativa,Prospecção,125299.69,
+1949,2025-12-22,1,2,Prospecção ativa,Prospecção,54412.74,
+1950,2025-12-13,5,4,Parceria,Prospecção,15296.54,
+1951,2025-11-27,6,5,Indicação,Prospecção,18050.54,
+1952,2025-11-27,1,5,Parceria,Prospecção,29957.45,
+1953,2025-12-21,1,4,Parceria,Prospecção,44691.9,
+1954,2025-12-04,5,4,Parceria,Reunião,42345.46,
+1955,2025-11-27,3,5,Prospecção ativa,Negociação,33914.14,
+1956,2025-12-16,4,1,Inbound,Prospecção,125754.22,
+1957,2025-12-12,6,5,Prospecção ativa,Reunião,46866.12,
+1958,2025-12-11,6,4,Indicação,Prospecção,115688.64,
+1959,2025-12-17,1,3,Prospecção ativa,Reunião,9117.6,
+1960,2025-12-22,5,4,Prospecção ativa,Fechado,38202.76,35
+1961,2025-12-07,6,4,Prospecção ativa,Prospecção,31160.74,
+1962,2025-12-22,6,6,Inbound,Reunião,57671.94,
+1963,2025-12-16,4,4,Indicação,Prospecção,107149.29,
+1964,2025-12-05,4,5,Prospecção ativa,Fechado,18500.55,59
+1965,2025-12-05,5,5,Prospecção ativa,Perdido,44149.1,71
+1966,2025-12-04,5,1,Evento,Negociação,33986.79,
+1967,2025-12-10,1,5,Evento,Perdido,15430.89,27
+1968,2025-12-23,2,6,Prospecção ativa,Fechado,23465.9,39
+1969,2025-12-07,5,5,Prospecção ativa,Reunião,82842.66,
+1970,2025-12-06,4,2,Prospecção ativa,Prospecção,30898.99,
+1971,2025-12-24,2,6,Prospecção ativa,Fechado,75936.16,15
+1972,2025-12-21,5,2,Inbound,Prospecção,49406.28,
+1973,2025-11-28,5,5,Parceria,Prospecção,96333.25,
+1974,2025-12-14,2,1,Prospecção ativa,Perdido,23801.41,30
+1975,2025-12-09,6,4,Parceria,Perdido,110426.45,63
+1976,2025-12-06,5,4,Indicação,Prospecção,80939.85,
+1977,2025-12-15,3,3,Evento,Perdido,37916.67,14
+1978,2025-12-04,5,5,Inbound,Prospecção,31771.22,
+1979,2025-12-04,4,6,Inbound,Perdido,64189.53,24
+1980,2025-12-06,5,5,Prospecção ativa,Reunião,133692.09,
+1981,2025-12-10,4,4,Prospecção ativa,Prospecção,69029.23,
+1982,2025-12-10,3,4,Inbound,Reunião,61162.18,
+1983,2025-12-06,3,2,Prospecção ativa,Fechado,65476.92,58
+1984,2025-12-09,2,6,Prospecção ativa,Reunião,15515.04,
+1985,2025-12-07,5,5,Prospecção ativa,Prospecção,20666.25,
+1986,2025-11-30,2,2,Prospecção ativa,Prospecção,78508.38,
+1987,2025-12-12,6,6,Indicação,Reunião,50969.27,
+1988,2025-11-30,1,2,Prospecção ativa,Prospecção,8299.83,
+1989,2025-12-17,4,1,Prospecção ativa,Prospecção,42326.76,
+1990,2025-12-15,5,4,Indicação,Fechado,94108.3,52
+1991,2025-12-11,1,3,Prospecção ativa,Prospecção,34211.56,
+1992,2025-12-02,6,4,Prospecção ativa,Prospecção,42107.7,
+1993,2025-12-21,4,3,Prospecção ativa,Perdido,566561.62,28

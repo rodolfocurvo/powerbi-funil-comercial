@@ -24,16 +24,16 @@ Dashboard executivo de funil comercial para a **Vetta Câmbio**, corretora de c�
 - **Ana Ribeiro e Bruno Costa** têm a maior conversão da equipe (13%).
 - **Prospecção ativa** gera 46% do pipeline; inbound responde por 20%.
 - **Agro e Importação** são os segmentos de maior receita; E-commerce, o menor.
-- Receita cresce no segundo semestre, com pico em outubro.
+- Receita cresce no segundo semestre; lida pela **data de ganho** (não pela data de criação), o pico do ano é dezembro (R$ 2,1 mi fechados no mês).
 
 ## Modelo de dados
 
 Esquema estrela clássico:
 
-- `fato_oportunidades` — 1.993 linhas: data, vendedor, segmento, origem, etapa, valor estimado e ciclo em dias.
+- `fato_oportunidades` — 1.993 linhas: data de criação, vendedor, segmento, origem, etapa, valor estimado, ciclo em dias e **data de fechamento** (preenchida só nas etapas Fechado/Perdido; vazia nas oportunidades abertas).
 - `dim_vendedores` — vendedor e região.
 - `dim_segmentos` — segmento de mercado.
-- `dim_data` — tabela de datas criada em DAX (`CALENDAR` + `ADDCOLUMNS` com ano, mês, nome do mês e trimestre), relacionada à data de criação.
+- `dim_data` — tabela de datas criada em DAX (`CALENDAR` + `ADDCOLUMNS` com ano, mês, nome do mês e trimestre). Relacionamento **ativo** com a data de criação e relacionamento **inativo** com a data de fechamento (ver seção USERELATIONSHIP abaixo). Como 27 oportunidades criadas em 2025 fecham no início de 2026, a `dim_data` deve cobrir 2025–2026: `CALENDAR(DATE(2025,1,1), DATE(2026,12,31))`.
 
 ## Tratamento no Power Query
 
@@ -43,7 +43,8 @@ O CSV usa ponto como separador decimal; o Power BI em português lê o ponto com
 = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",
     {{"id_oportunidade", Int64.Type}, {"data_criacao", type date},
      {"id_vendedor", Int64.Type}, {"id_segmento", Int64.Type},
-     {"valor_estimado", type number}, {"ciclo_dias", type number}}, "en-US")
+     {"valor_estimado", type number}, {"ciclo_dias", type number},
+     {"data_fechamento", type date}}, "en-US")
 ```
 
 O erro foi detectado conferindo a conta: ticket médio × fechadas não batia com a receita. Conferir número antes de publicar é parte do trabalho.
@@ -70,6 +71,33 @@ Ciclo Medio Dias = CALCULATE(AVERAGE(fato_oportunidades[ciclo_dias]),
 
 Perdidas = CALCULATE([Total Oportunidades], fato_oportunidades[etapa] = "Perdido")
 ```
+
+## Receita pela data de ganho (USERELATIONSHIP)
+
+Com a `dim_data` ligada só à data de criação, o gráfico de receita por mês mostra a **coorte de entrada**: oportunidades criadas naquele mês, mesmo que tenham fechado meses depois. Para ler a receita pelo mês em que o dinheiro foi ganho, o modelo usa um segundo relacionamento, **inativo**, entre `dim_data[Date]` e `fato_oportunidades[data_fechamento]`, ativado só dentro da medida:
+
+```dax
+Receita Fechada (data de ganho) =
+CALCULATE(
+    [Receita Fechada],
+    USERELATIONSHIP(dim_data[Date], fato_oportunidades[data_fechamento])
+)
+```
+
+Assim, oportunidades criadas continuam sendo lidas pela data de entrada e receita fechada pela data de ganho, sem duplicar a tabela de datas e sem cruzar coortes na taxa de conversão. É essa medida que alimenta o gráfico "Receita fechada por mês" da Visão Executiva.
+
+> Refinamento sugerido num comentário do LinkedIn por um analista de dados da comunidade — obrigado pela revisão.
+
+### Aplicar no .pbix (2 minutos no Power BI Desktop)
+
+O arquivo `funil-vetta-v2.pbix` publicado ainda traz o modelo anterior; a coluna nova já está no CSV e no script gerador. Para atualizar o dashboard:
+
+1. Abra o `.pbix`, vá em **Transformar dados** e confira se a consulta `fato_oportunidades` aponta para o CSV atualizado; a coluna `data_fechamento` entra como data (fórmula do Power Query acima). **Fechar e aplicar**.
+2. Se a `dim_data` só cobre 2025, edite a fórmula dela para `CALENDAR(DATE(2025,1,1), DATE(2026,12,31))` mantendo as colunas `Ano`, `Mes`, `MesNome` e `Trimestre`.
+3. Na exibição **Modelo**, arraste `dim_data[Date]` até `fato_oportunidades[data_fechamento]`. O Power BI cria o relacionamento como **inativo** (linha tracejada), porque já existe o ativo com `data_criacao` — é assim mesmo, não ative.
+4. Crie a medida `Receita Fechada (data de ganho)` colando o DAX acima.
+5. No gráfico "Receita fechada por mês", troque o valor de `Receita Fechada` para `Receita Fechada (data de ganho)`. Confira: o total continua R$ 11,8 mi e o pico mensal passa a ser dezembro.
+6. Salve e, se quiser, suba o `.pbix` atualizado no GitHub substituindo o atual.
 
 ## Arquivos
 

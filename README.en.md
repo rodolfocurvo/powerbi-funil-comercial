@@ -24,16 +24,16 @@ Executive sales-funnel dashboard for **Vetta Câmbio**, a **fictional** B2B FX b
 - **Ana Ribeiro and Bruno Costa** have the team's highest conversion (13%).
 - **Active prospecting** generates 46% of the pipeline; inbound accounts for 20%.
 - **Agribusiness and Import** are the highest-revenue segments; E-commerce, the lowest.
-- Revenue grows in the second half of the year, peaking in October.
+- Revenue grows in the second half of the year; read by **win date** (not creation date), the year's peak is December (R$ 2.1 mi closed in the month).
 
 ## Data model
 
 Classic star schema:
 
-- `fato_oportunidades` — 1,993 rows: date, salesperson, segment, source, stage, estimated value and cycle in days.
+- `fato_oportunidades` — 1,993 rows: creation date, salesperson, segment, source, stage, estimated value, cycle in days and **closing date** (filled only for Closed/Lost stages; blank for open opportunities).
 - `dim_vendedores` — salesperson and region.
 - `dim_segmentos` — market segment.
-- `dim_data` — date table created in DAX (`CALENDAR` + `ADDCOLUMNS` with year, month, month name and quarter), related to the creation date.
+- `dim_data` — date table created in DAX (`CALENDAR` + `ADDCOLUMNS` with year, month, month name and quarter). **Active** relationship to the creation date and **inactive** relationship to the closing date (see the USERELATIONSHIP section below). Since 27 opportunities created in 2025 close in early 2026, `dim_data` must span 2025–2026: `CALENDAR(DATE(2025,1,1), DATE(2026,12,31))`.
 
 ## Power Query treatment
 
@@ -43,7 +43,8 @@ The CSV uses a dot as decimal separator; Power BI in Portuguese reads the dot as
 = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",
     {{"id_oportunidade", Int64.Type}, {"data_criacao", type date},
      {"id_vendedor", Int64.Type}, {"id_segmento", Int64.Type},
-     {"valor_estimado", type number}, {"ciclo_dias", type number}}, "en-US")
+     {"valor_estimado", type number}, {"ciclo_dias", type number},
+     {"data_fechamento", type date}}, "en-US")
 ```
 
 The error was caught by checking the math: average ticket × closed deals did not match revenue. Checking numbers before publishing is part of the job.
@@ -70,6 +71,33 @@ Ciclo Medio Dias = CALCULATE(AVERAGE(fato_oportunidades[ciclo_dias]),
 
 Perdidas = CALCULATE([Total Oportunidades], fato_oportunidades[etapa] = "Perdido")
 ```
+
+## Revenue by win date (USERELATIONSHIP)
+
+With `dim_data` linked only to the creation date, the revenue-by-month chart shows the **entry cohort**: opportunities created that month, even if they closed months later. To read revenue by the month the money was actually won, the model uses a second, **inactive** relationship between `dim_data[Date]` and `fato_oportunidades[data_fechamento]`, activated only inside the measure:
+
+```dax
+Receita Fechada (data de ganho) =
+CALCULATE(
+    [Receita Fechada],
+    USERELATIONSHIP(dim_data[Date], fato_oportunidades[data_fechamento])
+)
+```
+
+That way, created opportunities are still read by entry date and closed revenue by win date, without duplicating the date table and without mixing cohorts in the conversion rate. This is the measure behind the "Closed revenue by month" chart on the Executive Overview page.
+
+> Refinement suggested in a LinkedIn comment by a data analyst from the community — thanks for the review.
+
+### Applying it to the .pbix (2 minutes in Power BI Desktop)
+
+The published `funil-vetta-v2.pbix` still carries the previous model; the new column is already in the CSV and in the generator script. To update the dashboard:
+
+1. Open the `.pbix`, go to **Transform data** and check that the `fato_oportunidades` query points to the updated CSV; the `data_fechamento` column comes in as a date (Power Query formula above). **Close & apply**.
+2. If `dim_data` only spans 2025, edit its formula to `CALENDAR(DATE(2025,1,1), DATE(2026,12,31))`, keeping the `Ano`, `Mes`, `MesNome` and `Trimestre` columns.
+3. In **Model** view, drag `dim_data[Date]` onto `fato_oportunidades[data_fechamento]`. Power BI creates the relationship as **inactive** (dashed line) because the active one to `data_criacao` already exists — that is expected, do not activate it.
+4. Create the `Receita Fechada (data de ganho)` measure by pasting the DAX above.
+5. In the "Closed revenue by month" chart, swap the value from `Receita Fechada` to `Receita Fechada (data de ganho)`. Check: the total stays R$ 11.8 mi and the monthly peak becomes December.
+6. Save and, if you like, upload the updated `.pbix` to GitHub replacing the current one.
 
 ## Files
 

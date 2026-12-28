@@ -43,13 +43,17 @@ for month in range(12):
         elif etapa in ("Proposta", "Negociação") and random.random() < 0.75: etapa = "Perdido"
         valor = round(random.lognormvariate(10.6, 0.75), 2)  # ~R$ 40k mediana
         ciclo = random.randint(7, 75) if etapa in ("Fechado", "Perdido") else ""
-        rows.append([oid, d.isoformat(), vid, sid, origem, etapa, valor, ciclo])
+        # data de fechamento: só para oportunidades encerradas (ganho ou perda);
+        # abertas ficam sem data. Permite ler receita pela data de ganho,
+        # não pela coorte de entrada (relacionamento inativo + USERELATIONSHIP).
+        fechamento = (d + timedelta(days=ciclo)).isoformat() if ciclo != "" else ""
+        rows.append([oid, d.isoformat(), vid, sid, origem, etapa, valor, ciclo, fechamento])
         oid += 1
 
 with open(OUT / "fato_oportunidades.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
     w.writerow(["id_oportunidade", "data_criacao", "id_vendedor", "id_segmento",
-                "origem", "etapa", "valor_estimado", "ciclo_dias"])
+                "origem", "etapa", "valor_estimado", "ciclo_dias", "data_fechamento"])
     w.writerows(rows)
 with open(OUT / "dim_vendedores.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f); w.writerow(["id_vendedor", "vendedor", "regiao"]); w.writerows(vendedores)

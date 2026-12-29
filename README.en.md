@@ -21,7 +21,7 @@ Executive sales-funnel dashboard for **Vetta Câmbio**, a **fictional** B2B FX b
 ## Insights the dashboard delivers
 
 - **Diego Santos** leads in revenue (R$ 3.0 mi) with a R$ 79 thousand ticket — an enterprise-account profile: closes fewer, bigger deals.
-- **Ana Ribeiro and Bruno Costa** have the team's highest conversion (13%).
+- **Ana Ribeiro (12.6%) and Bruno Costa (12.7%)** have the highest raw conversion; normalised per opportunity worked, Diego also leads revenue/opportunity (R$ 8,980) — see the portfolio-mix section below.
 - **Active prospecting** generates 46% of the pipeline; inbound accounts for 20%.
 - **Agribusiness and Import** are the highest-revenue segments; E-commerce, the lowest.
 - Revenue grows in the second half of the year; read by **win date** (not creation date), the year's peak is December (R$ 2.1 mi closed in the month).
@@ -70,6 +70,8 @@ Ciclo Medio Dias = CALCULATE(AVERAGE(fato_oportunidades[ciclo_dias]),
                      fato_oportunidades[etapa] = "Fechado")
 
 Perdidas = CALCULATE([Total Oportunidades], fato_oportunidades[etapa] = "Perdido")
+
+Receita por Oportunidade = DIVIDE([Receita Fechada], [Total Oportunidades])
 ```
 
 ## Revenue by win date (USERELATIONSHIP)
@@ -99,11 +101,57 @@ The published `funil-vetta-v2.pbix` still carries the previous model; the new co
 5. In the "Closed revenue by month" chart, swap the value from `Receita Fechada` to `Receita Fechada (data de ganho)`. Check: the total stays R$ 11.8 mi and the monthly peak becomes December.
 6. Save and, if you like, upload the updated `.pbix` to GitHub replacing the current one.
 
+## Conversion within segment (portfolio mix)
+
+Comparing raw conversion across salespeople mixes performance with portfolio mix: whoever handles bigger accounts tends to convert less and take longer. To separate the two, the project gained the **Revenue per Opportunity** measure and the **salesperson × segment** matrix. The numbers below come from the [`analise_segmentos.py`](analise_segmentos.py) script, which reads the same synthetic CSVs without changing any data.
+
+```dax
+Receita por Oportunidade = DIVIDE([Receita Fechada], [Total Oportunidades])
+```
+
+| Salesperson | Opportunities | Closed | Conversion | Closed revenue | Revenue/opportunity |
+|---|---:|---:|---:|---:|---:|
+| Diego Santos | 336 | 38 | 11.3% | R$ 3,017,135 | **R$ 8,980** |
+| Ana Ribeiro | 340 | 43 | 12.6% | R$ 2,143,695 | R$ 6,305 |
+| Carla Mendes | 348 | 32 | 9.2% | R$ 1,870,202 | R$ 5,374 |
+| Bruno Costa | 314 | 40 | 12.7% | R$ 1,811,577 | R$ 5,769 |
+| Felipe Rocha | 331 | 32 | 9.7% | R$ 1,595,053 | R$ 4,819 |
+| Elisa Prado | 324 | 31 | 9.6% | R$ 1,383,597 | R$ 4,270 |
+
+**Conversion by salesperson within each segment** (opportunities per cell in parentheses):
+
+| Salesperson | Import | Export | E-commerce | Industry | Agribusiness | Services |
+|---|---:|---:|---:|---:|---:|---:|
+| Ana Ribeiro | 11.1% (54) | 15.3% (59) | 2.1% (47) | 14.3% (56) | **20.6% (68)** | 8.9% (56) |
+| Bruno Costa | 17.6% (51) | 9.4% (53) | 9.1% (55) | 5.9% (51) | 17.5% (57) | 17.0% (47) |
+| Carla Mendes | 8.1% (62) | 7.8% (51) | 7.7% (52) | 11.4% (70) | 9.4% (64) | 10.2% (49) |
+| Diego Santos | 12.7% (71) | 15.5% (58) | 9.8% (41) | 4.7% (64) | 12.7% (55) | 12.8% (47) |
+| Elisa Prado | 10.5% (57) | 9.8% (41) | 8.7% (46) | 17.9% (67) | 7.6% (66) | 0.0% (47) |
+| Felipe Rocha | 17.3% (52) | 7.0% (43) | 6.2% (65) | 5.6% (54) | 8.0% (50) | 13.4% (67) |
+
+**Honest readout:**
+
+- **Diego leads both revenue and revenue/opportunity** (R$ 8,980, the team's highest): even normalised by opportunities worked, he extracts more revenue from each one — it is not just a high-ticket effect.
+- **Ana (12.6%) and Bruno (12.7%) lead raw conversion**, but with lower revenue/opportunity: they close more, at smaller tickets.
+- **Within segment, the picture changes:** Ana converts 20.6% in Agribusiness and only 2.1% in E-commerce; Diego drops to 4.7% in Industry. A salesperson ranking without segmentation hides where each person actually performs.
+- **Agribusiness and Import** are the most profitable segments per opportunity (~R$ 7.2k); **E-commerce** is the weakest (7.2% conversion, R$ 3,011/opportunity).
+- **Sample caution:** each matrix cell holds ~50 opportunities, so differences of a few percentage points may be noise. The matrix points to where to investigate; it does not sentence anyone.
+
+> Analysis suggested in a LinkedIn comment by Felipe Soares Oliveira, data analyst — thanks for the review.
+
+### Applying it to the .pbix (matrix and new measure)
+
+1. Create the measure by pasting the DAX above: `Receita por Oportunidade = DIVIDE([Receita Fechada], [Total Oportunidades])` and format it as currency.
+2. On the **Performance** page, add a **Matrix**: Rows = `dim_vendedores[vendedor]`, Columns = `dim_segmentos[segmento]`, Values = `Taxa de Conversao` (formatted as %).
+3. Add `Receita por Oportunidade` to the salesperson ranking on the same page.
+4. Check totals against the tables above (Diego: 11.3% and R$ 8,980/opportunity; Ana in Agribusiness: 20.6%). Save and, if you like, upload the updated `.pbix` replacing the current one.
+
 ## Files
 
 - [`funil-vetta-v2.pbix`](funil-vetta-v2.pbix) — full dashboard (open in Power BI Desktop, free).
 - [`dados/`](dados/) — the model's three CSVs.
 - [`gerar_dados.py`](gerar_dados.py) — script that generates the synthetic dataset.
+- [`analise_segmentos.py`](analise_segmentos.py) — reproduces the salesperson × segment matrix and revenue per opportunity from the CSVs.
 - [`logo-vetta-cambio.png`](logo-vetta-cambio.png) — fictional company's visual identity.
 
 ## How to reproduce
